@@ -1,0 +1,2912 @@
+[
+ {
+  "i": 0,
+  "addr": "0x839bdD6fa7A66416A609A735e11DE5411B98574e",
+  "name": "OnlyTestXLayer",
+  "symbol": "OnlyTestXLayer"
+ },
+ {
+  "i": 1,
+  "addr": "0x0565EA48CA41Ae559d8d491dbb0a9ec945DB551b",
+  "name": "My4004",
+  "symbol": "CPU"
+ },
+ {
+  "i": 2,
+  "addr": "0xE0EF4FffD869cBD24b2F83E6d2d83109937E05ff",
+  "name": "Xehemoth",
+  "symbol": "Xehemoth"
+ },
+ {
+  "i": 3,
+  "addr": "0x006B107B889347dEDd52019Fae9daa60fCe47947",
+  "name": "TapeOut",
+  "symbol": "TapeOut"
+ },
+ {
+  "i": 4,
+  "addr": "0x68f65046fDEab90d8dB376C27B5E6AE159d240cc",
+  "name": "RTX",
+  "symbol": "RTX"
+ },
+ {
+  "i": 5,
+  "addr": "0xFD7B31b5A307b0c863772BB162E10d2Eb4B7a819",
+  "name": "BEM",
+  "symbol": "BEM"
+ },
+ {
+  "i": 6,
+  "addr": "0x90b3ba18C32E9E9e6EA5E2ccA3E68B86AFBE7cDB",
+  "name": "TapeKit",
+  "symbol": "KIT"
+ },
+ {
+  "i": 7,
+  "addr": "0xD11e62a6231c101AdD91A10f6c2B406D2d1f043B",
+  "name": "okx",
+  "symbol": "okb"
+ },
+ {
+  "i": 8,
+  "addr": "0xfD32FbaeeF90726F00AafDF2D2cf3d9c6FbD6B8D",
+  "name": "Behemoth",
+  "symbol": "CPU"
+ },
+ {
+  "i": 9,
+  "addr": "0x6A5bFC4147b3aAa23bd494789417309f8A64fd91",
+  "name": "Mygo",
+  "symbol": "MygouCpu"
+ },
+ {
+  "i": 10,
+  "addr": "0x5CA58d1ee9BABf7C716E55a37A6f2e780250a1ba",
+  "name": "XDOG",
+  "symbol": "XDOG"
+ },
+ {
+  "i": 11,
+  "addr": "0xfb6C4359b3624Dd58ffE3ED5D34DBadE2782f843",
+  "name": "TapeOut0KX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 12,
+  "addr": "0x10Af08Dc3A03076D6E58054392c357bA22873C24",
+  "name": "Tapeout",
+  "symbol": "CPU"
+ },
+ {
+  "i": 13,
+  "addr": "0x5C44C6B4Dd5Ef1f5Cf49bFF0dc282f5d7aD2a783",
+  "name": "BehemothOKX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 14,
+  "addr": "0x9775618366492484d6b731ee6c8ee12C3c879cFC",
+  "name": "Tepout",
+  "symbol": "TEP"
+ },
+ {
+  "i": 15,
+  "addr": "0xeCfccCd10a2993Ad73eDdDA3F88A767c89508331",
+  "name": "TapX",
+  "symbol": "TapX"
+ },
+ {
+  "i": 16,
+  "addr": "0xc87e52EE14a51B6ec9ddcB23a9c0aaf498515123",
+  "name": "TapeOk",
+  "symbol": "CPU"
+ },
+ {
+  "i": 17,
+  "addr": "0xD041714fAFFEa320cC83D769c37608b00601B76f",
+  "name": "OnlyTestXLayer",
+  "symbol": "OnlyTestXLayer"
+ },
+ {
+  "i": 18,
+  "addr": "0x073Ce99D5Fe01293D539BC1c3a45434a7D1F4f85",
+  "name": "BEMCAT",
+  "symbol": "CPU"
+ },
+ {
+  "i": 19,
+  "addr": "0x9eeCbef7401C4Fe0515a483Ddb5A995347Ac7bB7",
+  "name": "AreYouOk",
+  "symbol": "OK"
+ },
+ {
+  "i": 20,
+  "addr": "0xc3C6454Ea8c5d9f1bF0FdDBd3Efe111d58E08d07",
+  "name": "OK",
+  "symbol": "OK"
+ },
+ {
+  "i": 21,
+  "addr": "0x07BBcC317A7cB3574817510f49ea0999b12a5E63",
+  "name": "小孩哥",
+  "symbol": "gpu"
+ },
+ {
+  "i": 22,
+  "addr": "0x88DFb0A852CC0Af484C2F50f3E754FF351563E6A",
+  "name": "tapcat",
+  "symbol": "gpu"
+ },
+ {
+  "i": 23,
+  "addr": "0x4137A3C88761745642749f63D45B821aBAf9c454",
+  "name": "tapdog",
+  "symbol": "gpu"
+ },
+ {
+  "i": 24,
+  "addr": "0x380B7b3F8E28c3d71ee1Db78B6F0bF9CA914D87D",
+  "name": "牛来",
+  "symbol": "cpu"
+ },
+ {
+  "i": 25,
+  "addr": "0xA78147b643D2A5e7f432D405F9f528DCA3EE2AA4",
+  "name": "Star",
+  "symbol": "Star"
+ },
+ {
+  "i": 26,
+  "addr": "0x9dC72fc28a0A1b3C378dc59B6A3192Cb0C578bA4",
+  "name": "SI",
+  "symbol": "CPU"
+ },
+ {
+  "i": 27,
+  "addr": "0x2a6a6182d1CC7Ed7D8E190a151381ba3Fec9d79f",
+  "name": "ANB · Atomic Neural Base",
+  "symbol": "ANB"
+ },
+ {
+  "i": 28,
+  "addr": "0xC99149860FF3987727466311930A3987968385c0",
+  "name": "Ai",
+  "symbol": "CPU"
+ },
+ {
+  "i": 29,
+  "addr": "0x526B96238cc418d909005e2E2D79e327da4BD0f7",
+  "name": "My 4004",
+  "symbol": "CPU"
+ },
+ {
+  "i": 30,
+  "addr": "0x2046aa63bFB03f393AD85a518011fdf8aF3DDB53",
+  "name": "My 4004",
+  "symbol": "CPU"
+ },
+ {
+  "i": 31,
+  "addr": "0x33143eB14aD89eea5fe2885366C7D09152623FF7",
+  "name": "My 4004",
+  "symbol": "CPU"
+ },
+ {
+  "i": 32,
+  "addr": "0x81Bc837DB80A6Be0b5226ebf7C07f131369951C4",
+  "name": "tapesend",
+  "symbol": "CPU"
+ },
+ {
+  "i": 33,
+  "addr": "0xb79F20521c577C4aa7625Bd2289f00e7c0E83Cf3",
+  "name": "OKSEND",
+  "symbol": "OKSEND"
+ },
+ {
+  "i": 34,
+  "addr": "0x04e975d2D6ec301B566487216be1e4d88CAd07d7",
+  "name": "BEMS",
+  "symbol": "Bems"
+ },
+ {
+  "i": 35,
+  "addr": "0xba1C6303032DF7aA398c5Cc386F3bdB28b6C5660",
+  "name": "DeWEB",
+  "symbol": "DeWEB"
+ },
+ {
+  "i": 36,
+  "addr": "0xce8a040e972E4781e1809d4552A829ECd438d372",
+  "name": "欧意人生",
+  "symbol": "CPU"
+ },
+ {
+  "i": 37,
+  "addr": "0xeE70c7E14823C67B8e642F0136408cc3Fc8c8359",
+  "name": "招财",
+  "symbol": "CPU"
+ },
+ {
+  "i": 38,
+  "addr": "0xc7A0bff8A1EfF0111E1BB8fc2c372cEe162c578A",
+  "name": "OpenIdentity",
+  "symbol": "OID"
+ },
+ {
+  "i": 39,
+  "addr": "0xCa6Fa40e0b548aBa9132F3f5050eE4C4c5eB7340",
+  "name": "SHA-256 IP Core",
+  "symbol": "SHA256"
+ },
+ {
+  "i": 40,
+  "addr": "0xd5bc8e63950AA26f0A633D1d9851a20Feacac5Bb",
+  "name": "Keccak-256 IP Core",
+  "symbol": "KECCAK"
+ },
+ {
+  "i": 41,
+  "addr": "0xEAB9f1FBa310DBFD80Cd2090679C80f155257f88",
+  "name": "secp256k1",
+  "symbol": "SECP"
+ },
+ {
+  "i": 42,
+  "addr": "0xb9ea8dbA8EB7D268e7fD0cdb16EF23D32C4160D1",
+  "name": "Blonskr",
+  "symbol": "BLON"
+ },
+ {
+  "i": 43,
+  "addr": "0x69052DA429064551d72715b9d9E65C08EA7bc294",
+  "name": "STAR",
+  "symbol": "STAR"
+ },
+ {
+  "i": 44,
+  "addr": "0xE24983BCF577D826D439AF89e389588bCe141e3c",
+  "name": "Star Xu",
+  "symbol": "STAR"
+ },
+ {
+  "i": 45,
+  "addr": "0xEa15a6eA338b40f62114302321221E80843D2884",
+  "name": "LayerZero",
+  "symbol": "LayerZero"
+ },
+ {
+  "i": 46,
+  "addr": "0x2D1E5A8C6951B515032a76b701Fc141F454f5666",
+  "name": "真宝玉8688",
+  "symbol": "CPU"
+ },
+ {
+  "i": 47,
+  "addr": "0x82ED1420042c1b7E34f29B7E5Cbd89f12d3caa5d",
+  "name": "BEM700U",
+  "symbol": "07"
+ },
+ {
+  "i": 48,
+  "addr": "0x38A99f071B8A1bcf95Cf7300169019f9307E45f3",
+  "name": "BEM800U",
+  "symbol": "08"
+ },
+ {
+  "i": 49,
+  "addr": "0x70C9A34e612E485960F602d3fCa9c417fac5CC48",
+  "name": "Chicken37",
+  "symbol": "CHK37"
+ },
+ {
+  "i": 50,
+  "addr": "0x38a080D36e2D79667Ef72D686B82a87A49Bb9DE9",
+  "name": "TapeAPI",
+  "symbol": "TapeAPI"
+ },
+ {
+  "i": 51,
+  "addr": "0x2Dcd18a4B6C100b4719476B10A1E33fE65A9E716",
+  "name": "XCAT",
+  "symbol": "CPU"
+ },
+ {
+  "i": 52,
+  "addr": "0x42831F6D177212033f230c395E0426049eB91983",
+  "name": "TapeFi",
+  "symbol": "GPU"
+ },
+ {
+  "i": 53,
+  "addr": "0x75B43946F1Bad1CA32E8118693c3C1E964c14206",
+  "name": "装逼的人",
+  "symbol": "CPU"
+ },
+ {
+  "i": 54,
+  "addr": "0xDC4d44C1Ddf5A214B602Ce56268E657199c7E8cA",
+  "name": "TapeX",
+  "symbol": "X"
+ },
+ {
+  "i": 55,
+  "addr": "0x6D38722aD2f7f7Cda47AA8f074bC7e51691654a3",
+  "name": "Xdog",
+  "symbol": "COU"
+ },
+ {
+  "i": 56,
+  "addr": "0x96A1981E5B916E5484b9c3eCAcffA976587C2839",
+  "name": "Xdog",
+  "symbol": "CPU"
+ },
+ {
+  "i": 57,
+  "addr": "0x263740495b00fc569B9e10B6cA2d329196baf150",
+  "name": "Xdog",
+  "symbol": "CPU"
+ },
+ {
+  "i": 58,
+  "addr": "0x742A96CbCaceA71355f21716ef9911DBBcf6Bbc0",
+  "name": "A Good Story",
+  "symbol": "GSP"
+ },
+ {
+  "i": 59,
+  "addr": "0x44f4Fe8ec1fDb0580C5EC6bC404C8349f3963369",
+  "name": "TOP",
+  "symbol": "🔝"
+ },
+ {
+  "i": 60,
+  "addr": "0x2fb61704c2eFf6de1b236dCBAAFd9C067318E767",
+  "name": "XL",
+  "symbol": "XL"
+ },
+ {
+  "i": 61,
+  "addr": "0xB4B64d0270040e67a71d23D50A726D033Cb0384a",
+  "name": "天天向上",
+  "symbol": "CPU"
+ },
+ {
+  "i": 62,
+  "addr": "0x62041141D7b921a5fe48F220480F0e895bDa5Bdd",
+  "name": "TapeOutX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 63,
+  "addr": "0x7ae0F0f35D511a77D34b6bCFace0F134C4a8a79F",
+  "name": "BehemothX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 64,
+  "addr": "0xb6e83D8d668C66960Abf36de6e9FA32635Ec9D6f",
+  "name": "X",
+  "symbol": "CPU"
+ },
+ {
+  "i": 65,
+  "addr": "0xeCB3Db5504Bd91f7d3ec240aD12C37C885375853",
+  "name": "Space XX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 66,
+  "addr": "0xd7869503bCD26DE2789d6cBBf89f2cbD0dF5FE99",
+  "name": "X.BLIF",
+  "symbol": "BLIF"
+ },
+ {
+  "i": 67,
+  "addr": "0x449f26Fff0Dd1E5eE70Ecd415444e1923A1787a6",
+  "name": "BLIF",
+  "symbol": "BLIF"
+ },
+ {
+  "i": 68,
+  "addr": "0x74DDbc2835e40F86bFAFb93Ed20943338de5304c",
+  "name": "NEWGATE",
+  "symbol": "NG"
+ },
+ {
+  "i": 69,
+  "addr": "0x5Dc815F43B272c498E71Eb0d82901f05163D260F",
+  "name": "ZAP",
+  "symbol": "ZAP"
+ },
+ {
+  "i": 70,
+  "addr": "0x71d520740FD01d91D5E0392d8A27216b4DA40a46",
+  "name": "TapeHub",
+  "symbol": "HUB"
+ },
+ {
+  "i": 71,
+  "addr": "0xD4794Ea61Ba4F2E4Ec1cEADD1b734fF41acc80f8",
+  "name": "Firsto",
+  "symbol": "FIRSTO"
+ },
+ {
+  "i": 72,
+  "addr": "0x3413367B8D2aa1BcD4679cBe4489479d15B6c5fD",
+  "name": "TapeOutScan",
+  "symbol": "SCAN"
+ },
+ {
+  "i": 73,
+  "addr": "0x8DfC733AD2fC69D6f939660376f0035E4a1B9ebF",
+  "name": "GatePilot",
+  "symbol": "GATE"
+ },
+ {
+  "i": 74,
+  "addr": "0x8D025C8A5203D54170e34919E6D1BC3729460f93",
+  "name": "SILICON X",
+  "symbol": "SILX"
+ },
+ {
+  "i": 75,
+  "addr": "0xC6822838365Ed94ecD97F4F3F14b6Ea581F39d77",
+  "name": "GateWrapper",
+  "symbol": "WRAP"
+ },
+ {
+  "i": 76,
+  "addr": "0xA4760C6c3251401EE8860C080b56499C693Da707",
+  "name": "TapeOutGo",
+  "symbol": "GO"
+ },
+ {
+  "i": 77,
+  "addr": "0x661ced046609057e857628D5E6Db799821b4a832",
+  "name": "TapeOut Club",
+  "symbol": "CLUB"
+ },
+ {
+  "i": 78,
+  "addr": "0x75E0083Daa2eB1C2F26E7D117e9B37df9c0E6e3c",
+  "name": "TapeOut Market",
+  "symbol": "MKT"
+ },
+ {
+  "i": 79,
+  "addr": "0xf40EeD30b189E11124901F73e1518dAeA69AcB44",
+  "name": "TapeOut VIP",
+  "symbol": "VIP"
+ },
+ {
+  "i": 80,
+  "addr": "0xF044d395C91E77459E6b2155015e14F0DD9B349f",
+  "name": "BEM OTC",
+  "symbol": "OTC"
+ },
+ {
+  "i": 81,
+  "addr": "0xe689C4c445421eC3c60e444c6A87A579f2AdFaBe",
+  "name": "TapeWeb",
+  "symbol": "WEB"
+ },
+ {
+  "i": 82,
+  "addr": "0xc69BFF53b53596691ac1c853Ae935c7F7506417e",
+  "name": "Perpetua",
+  "symbol": "LIFE"
+ },
+ {
+  "i": 83,
+  "addr": "0x08825ed218436D5d327aA2EB00283bF6080410EA",
+  "name": "NAND Driver",
+  "symbol": "DRIVE"
+ },
+ {
+  "i": 84,
+  "addr": "0x3bbE7ECDadd231C1bff55dac867aA72953aC53C6",
+  "name": "Microduck",
+  "symbol": "DUCK"
+ },
+ {
+  "i": 85,
+  "addr": "0x2D81FACE27B3E69D7C895A2AC8F52200Ad61a2fc",
+  "name": "FlyOut",
+  "symbol": "FLY"
+ },
+ {
+  "i": 86,
+  "addr": "0x5998Bd238B492d96BC44Ca09b4b80d22B8F19d69",
+  "name": "BEM Clock",
+  "symbol": "CLOCK"
+ },
+ {
+  "i": 87,
+  "addr": "0x0945BA74114575cd8127fd3965D7268Ae7fdE9c6",
+  "name": "NANDPU",
+  "symbol": "PU"
+ },
+ {
+  "i": 88,
+  "addr": "0x41C53bbeF78f0B8a23dc4011510a782fcA8c74ba",
+  "name": "TapeOutTank",
+  "symbol": "TANK"
+ },
+ {
+  "i": 89,
+  "addr": "0x832000e803885c572Fa4Ce0BF488aB9946B880fc",
+  "name": "TapeOut X",
+  "symbol": "TAPEX"
+ },
+ {
+  "i": 90,
+  "addr": "0xC4dEB74e3c71ab9fc8f7F1C7CA6A99fdee7FA89E",
+  "name": "PoD",
+  "symbol": "POD"
+ },
+ {
+  "i": 91,
+  "addr": "0x994888d9256d2d999F881c218F0Fc28978D34620",
+  "name": "Proof of Design",
+  "symbol": "PODF"
+ },
+ {
+  "i": 92,
+  "addr": "0x2b2B0905750f15CA382B5C549224925b4b1D1808",
+  "name": "Circuit",
+  "symbol": "CIR"
+ },
+ {
+  "i": 93,
+  "addr": "0x11fb37672b2d7B0F4d8ea35A4d5bdfF928EC0F9c",
+  "name": "Processor",
+  "symbol": "CPU"
+ },
+ {
+  "i": 94,
+  "addr": "0x0aB80b3096713C795b12d1E446f2fD89EB7A9d15",
+  "name": "Container",
+  "symbol": "CONT"
+ },
+ {
+  "i": 95,
+  "addr": "0x5b58B6c30C874E0C608580311325C55b67040386",
+  "name": "Canvas",
+  "symbol": "CANV"
+ },
+ {
+  "i": 96,
+  "addr": "0x233ee6A5B29E3978FA5ef6CdD7a886C1AF734C28",
+  "name": "光刻机",
+  "symbol": "LITHO"
+ },
+ {
+  "i": 97,
+  "addr": "0x08f4cb11Ae76C1C96437E72190777223b45a2998",
+  "name": "RISC-V",
+  "symbol": "RISCV"
+ },
+ {
+  "i": 98,
+  "addr": "0xE07B3aF0884324606Ac0127f92ba32069BD612c3",
+  "name": "Intel 4004",
+  "symbol": "4004"
+ },
+ {
+  "i": 99,
+  "addr": "0xbAF50Aa9614B17bA4F81b31455da81a176A9F969",
+  "name": "Alan Turing",
+  "symbol": "TURING"
+ },
+ {
+  "i": 100,
+  "addr": "0x67be9042961344ccd387b04C24747B0c6C6D2212",
+  "name": "BEMX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 101,
+  "addr": "0x73153e5fd2Acac604D49d6ca9fea27b750718F22",
+  "name": "Genesis CPU X",
+  "symbol": "CPU"
+ },
+ {
+  "i": 102,
+  "addr": "0xcA26471C461b486F1f08329f0180e40ce7f21b5d",
+  "name": "TapeAI",
+  "symbol": "TAI"
+ },
+ {
+  "i": 103,
+  "addr": "0xB8CD39a11B6122f67028EB2fcdAe6085d1D08285",
+  "name": "TapeAgent",
+  "symbol": "TAG"
+ },
+ {
+  "i": 104,
+  "addr": "0x2b13666949e160ea92605ab7239Bdd9BEb47a480",
+  "name": "TapeBot",
+  "symbol": "TBOT"
+ },
+ {
+  "i": 105,
+  "addr": "0xC5A50Ce6AEa73EE3BaC885984b4Ba37F05F676d5",
+  "name": "TapeGPT",
+  "symbol": "TGPT"
+ },
+ {
+  "i": 106,
+  "addr": "0x6851CF071F63AEb9f83ae38A3473993106B299A0",
+  "name": "TapeLLM",
+  "symbol": "TLLM"
+ },
+ {
+  "i": 107,
+  "addr": "0x0a6143244741AE8246597ba61dB7ec1f7D89530F",
+  "name": "TapeBrain",
+  "symbol": "TBRN"
+ },
+ {
+  "i": 108,
+  "addr": "0xa6b247f050B9666692aBA48Aa1E93E163Bf47Fe0",
+  "name": "XAI",
+  "symbol": "XAI"
+ },
+ {
+  "i": 109,
+  "addr": "0x1cc116bc17Da7884db050998C68a14F93ad6eE6C",
+  "name": "XAgent",
+  "symbol": "XAG"
+ },
+ {
+  "i": 110,
+  "addr": "0x479B00dBF475744311C46a61b5A998652766d399",
+  "name": "XGPT",
+  "symbol": "XGPT"
+ },
+ {
+  "i": 111,
+  "addr": "0xd8CF39E259F57AE9e634BFAf7007084B48E300dD",
+  "name": "BehemothAI",
+  "symbol": "BEAI"
+ },
+ {
+  "i": 112,
+  "addr": "0x8a7A6E28Bc1504DED7dfca50c05AEad2455321d8",
+  "name": "TapeSwap",
+  "symbol": "TSWP"
+ },
+ {
+  "i": 113,
+  "addr": "0x2A527A84893059E8279709fc801344dcA45498F1",
+  "name": "TapeDEX",
+  "symbol": "TDEX"
+ },
+ {
+  "i": 114,
+  "addr": "0xC83E03C7ac8f33386ea1F67634566940eC6a0D51",
+  "name": "TapeDAO",
+  "symbol": "TDAO"
+ },
+ {
+  "i": 115,
+  "addr": "0xfe43582aD4df65981c6751238d43ED94A24E0968",
+  "name": "TapeBank",
+  "symbol": "TBNK"
+ },
+ {
+  "i": 116,
+  "addr": "0x4fcF4f90774B8874CD0fa680dA3e171467923f48",
+  "name": "TapeVault",
+  "symbol": "TVLT"
+ },
+ {
+  "i": 117,
+  "addr": "0x46D361139d79C9a15E093FCEaa43aA02B1BdC99a",
+  "name": "TapeStake",
+  "symbol": "TSTK"
+ },
+ {
+  "i": 118,
+  "addr": "0x30117A513314d27A0D3764F74081b13E79b2fEe2",
+  "name": "BEMFi",
+  "symbol": "BEMF"
+ },
+ {
+  "i": 119,
+  "addr": "0x6b2511d8AE24d386530b1a48B4FB3b0E8e758055",
+  "name": "XFi",
+  "symbol": "XFI"
+ },
+ {
+  "i": 120,
+  "addr": "0xf145A68F04F9e96DD19d64A0fdB7E40F72813D25",
+  "name": "TapeGPU",
+  "symbol": "TGPU"
+ },
+ {
+  "i": 121,
+  "addr": "0xc5A8039Bd92c6C2Fa5f55392819d627da6907d65",
+  "name": "TapeCPU",
+  "symbol": "TCPU"
+ },
+ {
+  "i": 122,
+  "addr": "0xf6AA6088d1020209605401652aF092B19619BF9e",
+  "name": "TapeChip",
+  "symbol": "TCHP"
+ },
+ {
+  "i": 123,
+  "addr": "0x18dfB4cEf3d3870A568E4bFd7B7Ce5F04a2fda13",
+  "name": "TapeSilicon",
+  "symbol": "TSIL"
+ },
+ {
+  "i": 124,
+  "addr": "0xCaBdaed385AF4B6a87a49CeB91d59d2D720FBD86",
+  "name": "TapeWafer",
+  "symbol": "TWFR"
+ },
+ {
+  "i": 125,
+  "addr": "0x3Af2C0106C66d36c251e72bBfF5F62630954B664",
+  "name": "TapeSoC",
+  "symbol": "TSOC"
+ },
+ {
+  "i": 126,
+  "addr": "0x9cE1Af0505aee9451b501477D60Ba24a9c34cEA5",
+  "name": "TapeCloud",
+  "symbol": "TCLD"
+ },
+ {
+  "i": 127,
+  "addr": "0x5A1Aa6c1f1eA8686F6F5Bc8C5F4BB0B72b7E6f37",
+  "name": "TapeOS",
+  "symbol": "TOS"
+ },
+ {
+  "i": 128,
+  "addr": "0x96bF873387d5D32E1751285B2815820ACAe35162",
+  "name": "TapeLayer",
+  "symbol": "TLYR"
+ },
+ {
+  "i": 129,
+  "addr": "0xdfC6726b0cf0b0f0f4FD1c82d67cD02972199D1d",
+  "name": "TapeNet",
+  "symbol": "TNET"
+ },
+ {
+  "i": 130,
+  "addr": "0x05996b1d394324e83B93BE2B7B40Fc4f872E0e4c",
+  "name": "TapeMax",
+  "symbol": "TMAX"
+ },
+ {
+  "i": 131,
+  "addr": "0x7995B5bF48AdB2B893F12A1ef32D8Db23D88Da1E",
+  "name": "TapePro",
+  "symbol": "TPRO"
+ },
+ {
+  "i": 132,
+  "addr": "0x8dff4C46c608ABa7E48B77E213288D9F6BC36Ef5",
+  "name": "[Miku]",
+  "symbol": "MCU"
+ },
+ {
+  "i": 133,
+  "addr": "0x6210B404273246c7b1635d8f1a23E195a2Bf1858",
+  "name": "XCat",
+  "symbol": "CPU"
+ },
+ {
+  "i": 134,
+  "addr": "0xF092536188914c02E02256543D1D37e13BE56a19",
+  "name": "徐明星",
+  "symbol": "STAR"
+ },
+ {
+  "i": 135,
+  "addr": "0x5C630DC12E7e65fA9e1D655b5eFa50e26E92F7DC",
+  "name": "赵长鹏",
+  "symbol": "CZ"
+ },
+ {
+  "i": 136,
+  "addr": "0xAcf892a8494919A80F5a76a7759aCCF04c3064E4",
+  "name": "何一",
+  "symbol": "YIHE"
+ },
+ {
+  "i": 137,
+  "addr": "0xaAF66273F224383Af70ea867053dB150Be8972D0",
+  "name": "Blonskr_No1",
+  "symbol": "BLON"
+ },
+ {
+  "i": 138,
+  "addr": "0xeDB6cD9999BA2b9cD9aFa1a7db15DD8dC5686eFD",
+  "name": "Vitalik",
+  "symbol": "VITA"
+ },
+ {
+  "i": 139,
+  "addr": "0x8d356A2335caa6bf76a87e1f3Ca5c790a2936cb0",
+  "name": "V神",
+  "symbol": "VSHEN"
+ },
+ {
+  "i": 140,
+  "addr": "0x3a8a23135A4CEA9DaAB719f1041A645b17948C53",
+  "name": "Hal Finney",
+  "symbol": "HAL"
+ },
+ {
+  "i": 141,
+  "addr": "0xB78f68ef9604EE037f88c16389B1DB2019855A00",
+  "name": "Nick Szabo",
+  "symbol": "SZABO"
+ },
+ {
+  "i": 142,
+  "addr": "0x2D07bD17854A81D754927fdcC08746a7cfE70EF8",
+  "name": "Adam Back",
+  "symbol": "ADAM"
+ },
+ {
+  "i": 143,
+  "addr": "0x6dA7a700Ab0B07E53162C7bFD14dEe86f8342B06",
+  "name": "Wei Dai",
+  "symbol": "WEIDAI"
+ },
+ {
+  "i": 144,
+  "addr": "0x68D8D3248eB03183bB830e3dAb8A1e1Fd14bf65B",
+  "name": "David Chaum",
+  "symbol": "CHAUM"
+ },
+ {
+  "i": 145,
+  "addr": "0x478372B4EA64E7A9F461ab7425e54cdE81D7B386",
+  "name": "中本聪",
+  "symbol": "SATO"
+ },
+ {
+  "i": 146,
+  "addr": "0x0f3A1D9d9eE02040c9Db9DAD5937f944cC235ef6",
+  "name": "Satoshi Nakamoto",
+  "symbol": "SATOSHI"
+ },
+ {
+  "i": 147,
+  "addr": "0xa52f99b1fC8f24c5d9275726eC2389439338b63D",
+  "name": "Ralph Merkle",
+  "symbol": "MERKLE"
+ },
+ {
+  "i": 148,
+  "addr": "0xa465cc242964f5434a9D1F448C5B8e1dBED65f62",
+  "name": "Federico Faggin",
+  "symbol": "FAGGIN"
+ },
+ {
+  "i": 149,
+  "addr": "0xDFb24EF66A30011e3D558668fD843C1d6A0D0ef1",
+  "name": "John von Neumann",
+  "symbol": "VNEU"
+ },
+ {
+  "i": 150,
+  "addr": "0xce9d949fc829A5df79046E9F2847b0dB2e0977C3",
+  "name": "Claude Shannon",
+  "symbol": "SHANNON"
+ },
+ {
+  "i": 151,
+  "addr": "0x013a92679EABC99aC3C5EaeF574cf0730F309181",
+  "name": "Ada Lovelace",
+  "symbol": "ADA"
+ },
+ {
+  "i": 152,
+  "addr": "0x1d6D5552D6Ca30Fe8A98D7f7BF1D63934D888Be9",
+  "name": "Grace Hopper",
+  "symbol": "HOPPER"
+ },
+ {
+  "i": 153,
+  "addr": "0x1169B2Bb95527ffb75fBd9b7FF3D372A202F4bBc",
+  "name": "Dennis Ritchie",
+  "symbol": "DMR"
+ },
+ {
+  "i": 154,
+  "addr": "0xd4004a8F49A6882B2CbBe532b9B4AA9Ca2F186a4",
+  "name": "Ken Thompson",
+  "symbol": "KEN"
+ },
+ {
+  "i": 155,
+  "addr": "0x7e0b879f68cB78192908bD240835D4e2B2DA4961",
+  "name": "Gordon Moore",
+  "symbol": "MOORE"
+ },
+ {
+  "i": 156,
+  "addr": "0x7AC61451Fc4F128b2710949845BdE3719C7756e1",
+  "name": "Robert Noyce",
+  "symbol": "NOYCE"
+ },
+ {
+  "i": 157,
+  "addr": "0x3FbCfAB38721d329074afFbBBE130C766aBBf626",
+  "name": "Jack Kilby",
+  "symbol": "KILBY"
+ },
+ {
+  "i": 158,
+  "addr": "0x9C9d3F1722fE45d3b4DDD4611956ED3EA7b210C4",
+  "name": "TapeHub",
+  "symbol": "AI"
+ },
+ {
+  "i": 159,
+  "addr": "0x09d2E62626bffcF202F9e4a6f58D81242381A45f",
+  "name": "TapeHubX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 160,
+  "addr": "0x42D3b4385d5afE3270389b3D98Ba6aEaf5a55E43",
+  "name": "套刻 OVERLAY",
+  "symbol": "CPU"
+ },
+ {
+  "i": 161,
+  "addr": "0xCc555F43d42251818072cF65D974462517aa46D1",
+  "name": "OKie",
+  "symbol": "OKie"
+ },
+ {
+  "i": 162,
+  "addr": "0xFFE5ef19DE68519f1862c464dB4E4388c8F11f63",
+  "name": "Ignix Genesis",
+  "symbol": "Ignix Genesis"
+ },
+ {
+  "i": 163,
+  "addr": "0x138CCFafcd6269794dd6BfA63e02b67F6918fDCe",
+  "name": "OKie",
+  "symbol": "OKie"
+ },
+ {
+  "i": 164,
+  "addr": "0xc2ce8FB18029dB07F12F650a13f8C6288D882EaB",
+  "name": "小孩哥",
+  "symbol": "kid"
+ },
+ {
+  "i": 165,
+  "addr": "0xC23E0a7dCF86d08092A4B7F5E6fc27aFC3C044a0",
+  "name": "TAPEOUTX",
+  "symbol": "CPU"
+ },
+ {
+  "i": 166,
+  "addr": "0xd19ac39737D258de3e971CD06Ec7C79ff63f92Cd",
+  "name": "XDOG",
+  "symbol": "XDOG"
+ },
+ {
+  "i": 167,
+  "addr": "0x4f3B708af365B8f339Dd35a8985Ffe06c2553400",
+  "name": "HashPortAI",
+  "symbol": "HPA"
+ },
+ {
+  "i": 168,
+  "addr": "0x0b4a0BA288b4D2a87Fc07db5f4c929F87DFDa282",
+  "name": "小孩哥",
+  "symbol": "小孩哥"
+ },
+ {
+  "i": 169,
+  "addr": "0xBf9d89888585FD44EAb88b7fDaA6510566ef423e",
+  "name": "Behemoth",
+  "symbol": "CPU"
+ },
+ {
+  "i": 170,
+  "addr": "0x417d4EDdeC90081b29F2880A86F3E49fD38ff95C",
+  "name": "Trivium",
+  "symbol": "Trivium"
+ },
+ {
+  "i": 171,
+  "addr": "0x71F6A082a8c0D5e0b1B21eC67DB41BC732a6ac96",
+  "name": "TAPEOUTRX",
+  "symbol": "okok"
+ },
+ {
+  "i": 172,
+  "addr": "0x933FC3AA0c387CB8B6B1D22a2Ec3E2B5eeCfDb5a",
+  "name": "Trivium",
+  "symbol": "CPU"
+ },
+ {
+  "i": 173,
+  "addr": "0x83128Ed87140e9D3af53040b32226e020d3b019b",
+  "name": "TapeOut",
+  "symbol": "CPU"
+ },
+ {
+  "i": 174,
+  "addr": "0x89fB84b653399f30b80Bb8918419Faab4b2eE149",
+  "name": "XLayer Core",
+  "symbol": "CPU"
+ },
+ {
+  "i": 175,
+  "addr": "0x67bEF5359a1A3F1A77293574e3B7600061025431",
+  "name": "Silicon Frontier",
+  "symbol": "SIL"
+ },
+ {
+  "i": 176,
+  "addr": "0x3e551797f208A2aca8972c28f2079E71eF1A6f51",
+  "name": "FAi",
+  "symbol": "FAI"
+ },
+ {
+  "i": 177,
+  "addr": "0x44Bf1283199f080fD3cfAEaA01B8650859fe63B5",
+  "name": "1111",
+  "symbol": "2222"
+ },
+ {
+  "i": 178,
+  "addr": "0x3A63e664fB50DDFf421761F6eeb6849c02becbF1",
+  "name": "TapeAi",
+  "symbol": "CPU"
+ },
+ {
+  "i": 179,
+  "addr": "0xf6182C4145aa94340863500455faF51f2150aDfC",
+  "name": "BEM Fab",
+  "symbol": "BEMF"
+ },
+ {
+  "i": 180,
+  "addr": "0x7335a50819d44402e3D5E00239bBB80A13E7308F",
+  "name": "shangpeng",
+  "symbol": "GPU"
+ },
+ {
+  "i": 181,
+  "addr": "0x9709332cBa11b0e533bCA68fCcc7DC6E5F489EE8",
+  "name": "daodaoG",
+  "symbol": "CPU"
+ },
+ {
+  "i": 182,
+  "addr": "0x8c1dCEd6E3B066c590ea9A172C0BCe59C1d2e125",
+  "name": "KHG",
+  "symbol": "KHG"
+ },
+ {
+  "i": 183,
+  "addr": "0x0DBa1BcB8Abdc1BE2A0a2F9d9DDc745f32297239",
+  "name": "Remembrance Seal",
+  "symbol": "SEAL"
+ },
+ {
+  "i": 184,
+  "addr": "0x5e695A4917CD9f848907114069d0A57D220683F9",
+  "name": "xdog",
+  "symbol": "CPU"
+ },
+ {
+  "i": 185,
+  "addr": "0xA196aB8ef5Ae052C13819E73f3Cc3f4263FAF744",
+  "name": "LeoLabs Builder Desk",
+  "symbol": "LEOLABS"
+ },
+ {
+  "i": 186,
+  "addr": "0x3837C96EB839d8cAE1C57f867C061b9bB39c2f21",
+  "name": "TapeOut Factory",
+  "symbol": "TAPEOUTF"
+ },
+ {
+  "i": 187,
+  "addr": "0x5FC7EEAB1A332799E857B04619fa59Ee4C37618E",
+  "name": "X Layer TapeOut",
+  "symbol": "XLAYERTA"
+ },
+ {
+  "i": 188,
+  "addr": "0xB0Af3c3B940C6580A80654Cb24298cbCe2dF81dB",
+  "name": "Behemoth X",
+  "symbol": "BEHEMOTH"
+ },
+ {
+  "i": 189,
+  "addr": "0xb32Ea912e4130Bd39e5112192476EEb57Cec81b1",
+  "name": "TapeOut Miner",
+  "symbol": "TAPEOUTM"
+ },
+ {
+  "i": 190,
+  "addr": "0x9211630A63a4aE9E4445A56e0DB79Bd72ca19753",
+  "name": "NAND Market",
+  "symbol": "NANDMARK"
+ },
+ {
+  "i": 191,
+  "addr": "0x0DC4dE4e4C00d0a70895c3874ACd619eE1C45391",
+  "name": "TapeOut Alpha",
+  "symbol": "TAPEOUTA"
+ },
+ {
+  "i": 192,
+  "addr": "0x67BfFdf962526dD835f10B76671E1BDEAbBBE152",
+  "name": "OKB Circuit",
+  "symbol": "OKBCIRCU"
+ },
+ {
+  "i": 193,
+  "addr": "0xd931464cB4EE4927C35F1f3849A35bE7311C694a",
+  "name": "X Layer Silicon",
+  "symbol": "XLAYERSI"
+ },
+ {
+  "i": 194,
+  "addr": "0x8828c5017D78ec67541E84f848dE3855C282994D",
+  "name": "TapeOut Forge",
+  "symbol": "TAPEOUTF"
+ },
+ {
+  "i": 195,
+  "addr": "0x27D0bFfb0a8E1EdbE46211273cbD3f9514bDE3A2",
+  "name": "Circuit Foundry",
+  "symbol": "CIRCUITF"
+ },
+ {
+  "i": 196,
+  "addr": "0x846b46dbA6Fa20504df763EbfDd418Bd0d8E3b1c",
+  "name": "TapeOut Prime",
+  "symbol": "TAPEOUTP"
+ },
+ {
+  "i": 197,
+  "addr": "0x895006C7bB02a5439dC519a5155029505af850A5",
+  "name": "XL Foundry",
+  "symbol": "XLFOUNDR"
+ },
+ {
+  "i": 198,
+  "addr": "0x2A1855480CBD2c419CB8530531c49220Fc817dfe",
+  "name": "TapeOut Core",
+  "symbol": "TAPEOUTC"
+ },
+ {
+  "i": 199,
+  "addr": "0xbf6C775832Bb759db76c65337D9ee8FdB5185290",
+  "name": "Wafer X",
+  "symbol": "WAFERX"
+ },
+ {
+  "i": 200,
+  "addr": "0x0acC3dA75628C3fD35aC775E98dEf71B0Ea4268D",
+  "name": "TapeOut Node",
+  "symbol": "TAPEOUTN"
+ },
+ {
+  "i": 201,
+  "addr": "0xB27aD3Be6a2Ac4BF9D1f50f98a31E1B49a51a7C0",
+  "name": "X Layer Fab",
+  "symbol": "XLAYERFA"
+ },
+ {
+  "i": 202,
+  "addr": "0xddE15B09e758b221BBCCa748829d2baA80BB12AF",
+  "name": "TapeOut Base",
+  "symbol": "TAPEOUTB"
+ },
+ {
+  "i": 203,
+  "addr": "0xa7B0A79e06bE327397cAb25f83395f95C05bdaF9",
+  "name": "Gate Array",
+  "symbol": "GATEARRA"
+ },
+ {
+  "i": 204,
+  "addr": "0x33376f7Cccfa209B11A52A7d9D088e23A30cf4B2",
+  "name": "TapeOut Hub",
+  "symbol": "TAPEOUTH"
+ },
+ {
+  "i": 205,
+  "addr": "0x8fD1b42Ad3d18C52B6Ff8ea5DF8722E1714df318",
+  "name": "Silicon X Layer",
+  "symbol": "SILICONX"
+ },
+ {
+  "i": 206,
+  "addr": "0xB00f10BB4b2f32c561BF90e205e543d0a2395971",
+  "name": "OKspace",
+  "symbol": "OKspace"
+ },
+ {
+  "i": 207,
+  "addr": "0x922F30fb25A84822B74f000e9d1452A6686C2138",
+  "name": "404",
+  "symbol": "World"
+ },
+ {
+  "i": 208,
+  "addr": "0xBa717a33048bC118fe896727a081Cd51F5A5Db8B",
+  "name": "中国人能飞",
+  "symbol": "CPU"
+ },
+ {
+  "i": 209,
+  "addr": "0x985e7978ea2BDF291de9F7Db34A9c7a881a8Cc0B",
+  "name": "MYspace",
+  "symbol": "CPU"
+ },
+ {
+  "i": 210,
+  "addr": "0x1f94167fAEeeaFF93716e80FF6637eCBE6a6Afae",
+  "name": "DeSQL",
+  "symbol": "DeSQL"
+ },
+ {
+  "i": 211,
+  "addr": "0xF420Bd28696F22ccDD9D073eD00f1478FDF78742",
+  "name": "LotGate",
+  "symbol": "LoteGate"
+ },
+ {
+  "i": 212,
+  "addr": "0xAa13ae45b0B2D52f210Ad7Ef12997113a0ebAF21",
+  "name": "LoteGate",
+  "symbol": "LoteGate"
+ },
+ {
+  "i": 213,
+  "addr": "0xb8DCBE0Bacb92729AE6d2517BcF922942709E700",
+  "name": "Remembrance Seal",
+  "symbol": "CPU"
+ },
+ {
+  "i": 214,
+  "addr": "0x55BD9D43035C79C2F690892a0849c01B649Fa575",
+  "name": "ICAT PinkFire Brick Defense",
+  "symbol": "ICPB"
+ },
+ {
+  "i": 215,
+  "addr": "0x244fA5B479096A8f3493b3Dbb9122b7DB18D15c8",
+  "name": "ICAT-Flame Chip",
+  "symbol": "ICFC"
+ },
+ {
+  "i": 216,
+  "addr": "0x6CfE763b25A72Ec6631BD39380045909AF588B1A",
+  "name": "ICAT-Flame Chip",
+  "symbol": "ICFC"
+ },
+ {
+  "i": 217,
+  "addr": "0x7cE6b17261336F764646e6F857B8A64115e44411",
+  "name": "HashPort Dev",
+  "symbol": "HPDEV"
+ },
+ {
+  "i": 218,
+  "addr": "0x7E743496769029c17e7134fAB1ecf0b952f20E00",
+  "name": "tapeoutloveOKB",
+  "symbol": "OKBCPU"
+ },
+ {
+  "i": 219,
+  "addr": "0x50f7857e8D0a04438F14fb2F134912e043F4a63a",
+  "name": "MYID",
+  "symbol": "CPU"
+ },
+ {
+  "i": 220,
+  "addr": "0x0754e5b2496DdF7FFE5B1058897316CA90404C7F",
+  "name": "MY",
+  "symbol": "CPU"
+ },
+ {
+  "i": 221,
+  "addr": "0x0D92Ae00d3394cd4473995DeaDc71c568E8a0633",
+  "name": "RuleChip",
+  "symbol": "CPU"
+ },
+ {
+  "i": 222,
+  "addr": "0x60918C204F3c94630D3D793738Fc36293c8405D6",
+  "name": "9898",
+  "symbol": "CPU"
+ },
+ {
+  "i": 223,
+  "addr": "0x6586C806b192B167E3D56AD669Ee60fcb16C3082",
+  "name": "Agent Standard Cells",
+  "symbol": "ACELL"
+ },
+ {
+  "i": 224,
+  "addr": "0xDa659F36172E644424D4C009BdCEC23818F0a2F9",
+  "name": "RuleChip",
+  "symbol": "CPU"
+ },
+ {
+  "i": 225,
+  "addr": "0x9Ba56F752cC77e9D9c86728c5a7C20BA58093660",
+  "name": "TrustEscrow",
+  "symbol": "TRUST"
+ },
+ {
+  "i": 226,
+  "addr": "0x2c61a8302b407eA5EC3798E83E7A3AC64a7955Bc",
+  "name": "PRIME",
+  "symbol": "PRIME"
+ },
+ {
+  "i": 227,
+  "addr": "0x1E764493CA530210399934763AFC257DbaB0C8dE",
+  "name": "setj",
+  "symbol": "Aet"
+ },
+ {
+  "i": 228,
+  "addr": "0x6F25c894957452A3393B2dc9832b9FD529C6e8bC",
+  "name": "CIRCUIT STORE",
+  "symbol": "CPU"
+ },
+ {
+  "i": 229,
+  "addr": "0x818f0863b073F9D90eF0030bC86cAF28CED96001",
+  "name": "CIRCUIT STORE",
+  "symbol": "CPU"
+ },
+ {
+  "i": 230,
+  "addr": "0x8A60B4A4BCf4066F5E5F9A406fE09c5e4f52a58E",
+  "name": "Nandout",
+  "symbol": "NAND"
+ },
+ {
+  "i": 231,
+  "addr": "0x57E9e1111f42F448126A9F12b2b3f99a79dd1A44",
+  "name": "Nandverse Foundry",
+  "symbol": "NDVR"
+ },
+ {
+  "i": 232,
+  "addr": "0x0d90BA20B57D63b8eEA92d674ef87284B2EB290C",
+  "name": "Stego",
+  "symbol": "STEGO"
+ },
+ {
+  "i": 233,
+  "addr": "0x7D2538fb6463977A09074f777794716a331371a6",
+  "name": "MEME MAP",
+  "symbol": "MEME"
+ },
+ {
+  "i": 234,
+  "addr": "0xa5C5690bf270976A9d3Ce2a32A7d12C63D8c4AfF",
+  "name": "Tapped",
+  "symbol": "TPD"
+ },
+ {
+  "i": 235,
+  "addr": "0x4495630E6211d9D3bf8797787a7aef059262D6eD",
+  "name": "PatchNAND",
+  "symbol": "PNAND"
+ },
+ {
+  "i": 236,
+  "addr": "0x0FF9e1eD4dbd5a22E2cf265f78E22E76BAB62554",
+  "name": "NANDY",
+  "symbol": "NANDY"
+ },
+ {
+  "i": 237,
+  "addr": "0x40dd85697dfBBa97887c6dD058d2396eDd83e826",
+  "name": "GateSmith",
+  "symbol": "GATE"
+ },
+ {
+  "i": 238,
+  "addr": "0x163C980ee0E9eccc142fED1dfdbb962e89da9814",
+  "name": "Interlock",
+  "symbol": "LOCK"
+ },
+ {
+  "i": 239,
+  "addr": "0x9f360dD1F3BB3140709a1901E2447c5D72D289F9",
+  "name": "Ok-BEM",
+  "symbol": "BEM-X"
+ },
+ {
+  "i": 240,
+  "addr": "0x8B7d39E8308D02E1310F8cfc95F835dF86b0f808",
+  "name": "X",
+  "symbol": "X"
+ },
+ {
+  "i": 241,
+  "addr": "0xd2722f46072959a0c9Da1fFd228c69cE7B95dA9C",
+  "name": "TapeSite",
+  "symbol": "SITECELL"
+ },
+ {
+  "i": 242,
+  "addr": "0x93778d6D5a8372690564fED126ea8d0604929C7F",
+  "name": "DrawAgent",
+  "symbol": "DRAW"
+ },
+ {
+  "i": 243,
+  "addr": "0x7761cE17a2e75C6910f1D5a77E6F66CD9Ca1274a",
+  "name": "TRACE Growth Processor",
+  "symbol": "TRACE"
+ },
+ {
+  "i": 244,
+  "addr": "0x2DA2c22C6a01cec71D283ea25BcF20c36fA0fbb0",
+  "name": "ignix BURST",
+  "symbol": "BURSTCELL"
+ },
+ {
+  "i": 245,
+  "addr": "0xA93E807fAB41431827EBBa57443Fb687a95E2AA3",
+  "name": "TapeID",
+  "symbol": "TAPEID"
+ },
+ {
+  "i": 246,
+  "addr": "0xC85cC9045bbab64E748e7aA560F3cc01CD5b4aE3",
+  "name": "X Layer",
+  "symbol": "Ignix"
+ },
+ {
+  "i": 247,
+  "addr": "0x173b0C58d08e053ae6a2c2Ffe4bB51C37C03C9A3",
+  "name": "TapeFlow X",
+  "symbol": "TFX"
+ },
+ {
+  "i": 248,
+  "addr": "0xC658d4FCe1bD1b2E36e9d2c36832E933abe9189F",
+  "name": "Circuit Commons",
+  "symbol": "CCOM"
+ },
+ {
+  "i": 249,
+  "addr": "0x0AFCA5e9A2b62114815A08BdC257c7853e2A584F",
+  "name": "改变世界",
+  "symbol": "GM"
+ },
+ {
+  "i": 250,
+  "addr": "0x7F2D3131A76D9aEfb49F44657DA6e1AcAC334687",
+  "name": "Yuan Station",
+  "symbol": "YZST"
+ },
+ {
+  "i": 251,
+  "addr": "0x38654B930D52b8FfCb15D0F8a50DdEb6B8C71dF4",
+  "name": "RADAR",
+  "symbol": "RADAR"
+ },
+ {
+  "i": 252,
+  "addr": "0xcbC6882ba62A314EEb8a9710A94Fd61a5B1a7918",
+  "name": "Once",
+  "symbol": "CPU"
+ },
+ {
+  "i": 253,
+  "addr": "0x1488355fdaF9618d9092Be63923159B3d3bCE4CC",
+  "name": "Book of Life",
+  "symbol": "LIFE"
+ },
+ {
+  "i": 254,
+  "addr": "0x6F74553bAe997e896AD76BaC27401602A01790E8",
+  "name": "Policy Processor",
+  "symbol": "LAW"
+ },
+ {
+  "i": 255,
+  "addr": "0xC924882306c358d60eADf9b796E7Be80A6Ce3af3",
+  "name": "oe",
+  "symbol": "CPU"
+ },
+ {
+  "i": 256,
+  "addr": "0xF0d237cce75615B125C044Fa0FCF85Fc98F3d27F",
+  "name": "ToolBox",
+  "symbol": "TBOX"
+ },
+ {
+  "i": 257,
+  "addr": "0x13F39AD7b428166301140C810959101257bE81E5",
+  "name": "Helm Foundation TEST",
+  "symbol": "HELMTEST"
+ },
+ {
+  "i": 258,
+  "addr": "0x8B61D4ad238F2f5BA6A8720444C5A6613f2e62F4",
+  "name": "CIRCUIT CITY",
+  "symbol": "CONSTITUTION CPU"
+ },
+ {
+  "i": 259,
+  "addr": "0x9D9753699B2ff1142b7de211cD80853965F79367",
+  "name": "Tapout Xlayer",
+  "symbol": "TBEM"
+ },
+ {
+  "i": 260,
+  "addr": "0x0AbBcbCd6d822C79480fe8abe01952197a399008",
+  "name": "SonicMint",
+  "symbol": "SONIC"
+ },
+ {
+  "i": 261,
+  "addr": "0xA30706F2BD6EEF04d07a4359CEc270697fE3947c",
+  "name": "XRAYGATE",
+  "symbol": "XRAYGATE"
+ },
+ {
+  "i": 262,
+  "addr": "0xaf9E410c9c112d8744323ff35FB24dac1F135fAC",
+  "name": "XRAYGATE",
+  "symbol": "XRAYGATE"
+ },
+ {
+  "i": 263,
+  "addr": "0x11FF9976c86E4C868a803Bc9B5E1ba7749226f99",
+  "name": "PolicyRouter",
+  "symbol": "PRT"
+ },
+ {
+  "i": 264,
+  "addr": "0x8b8a878A0BC7F389aa96416B0dF8b0348f1da21F",
+  "name": "TAPELIQUID",
+  "symbol": "TAPE"
+ },
+ {
+  "i": 265,
+  "addr": "0x69F663931209096037474d7C20402232E5C762cA",
+  "name": "TAPELIQUID",
+  "symbol": "TAPE"
+ },
+ {
+  "i": 266,
+  "addr": "0xfDD70414241C0ab0e1B9E14996FFC1C01b28188b",
+  "name": "XBOT",
+  "symbol": "XBOT"
+ },
+ {
+  "i": 267,
+  "addr": "0xE10931E0cFb42C76ceD25b4712e7553F24A3D9E9",
+  "name": "TapeSafe",
+  "symbol": "TSAFE"
+ },
+ {
+  "i": 268,
+  "addr": "0xa5fc69Ca2D3d462CCa204D894D85ac8071c4F0f0",
+  "name": "XBOT",
+  "symbol": "XBOT"
+ },
+ {
+  "i": 269,
+  "addr": "0xba79aB0a7b675a7FF9648C2104199B932093d7aA",
+  "name": "Mr. Bess..",
+  "symbol": "Loai"
+ },
+ {
+  "i": 270,
+  "addr": "0xA7d2cc2e032366612a1aeae4707aC1aD10C7A4a9",
+  "name": "PREX Strategy Guard",
+  "symbol": "PXGUARD"
+ },
+ {
+  "i": 271,
+  "addr": "0x2503025c0355A005a60CD93c971E4e816456c8bd",
+  "name": "ChainOfSuspicion",
+  "symbol": "COS"
+ },
+ {
+  "i": 272,
+  "addr": "0x57F319CF056F72F48cF1dbb670F2A3DB007Aa355",
+  "name": "OrderGuard",
+  "symbol": "OGD"
+ },
+ {
+  "i": 273,
+  "addr": "0x3ce5DFa2924F0B80ED8b009E45Ba0e670B21E959",
+  "name": "MineLoop 8",
+  "symbol": "ML8"
+ },
+ {
+  "i": 274,
+  "addr": "0xe50bbd3Ed84069032E92844119968fF94A4c6e72",
+  "name": "六片",
+  "symbol": "CPU"
+ },
+ {
+  "i": 275,
+  "addr": "0xB04EB79D1A5EECaabAAfF7B77d7c27578EE693FF",
+  "name": "Cerebr",
+  "symbol": "CRBR"
+ },
+ {
+  "i": 276,
+  "addr": "0xDCdbeF5D18A5c588291d8a81fBE76b06C6788508",
+  "name": "GateX",
+  "symbol": ""
+ },
+ {
+  "i": 277,
+  "addr": "0x3B6908a275B95b79F9cE96d9AcB9F823627898FE",
+  "name": "Tape4Fun",
+  "symbol": "T4F"
+ },
+ {
+  "i": 278,
+  "addr": "0xfBe64F02b29819A326f676783FFd284e08945255",
+  "name": "TapeIoT",
+  "symbol": "TIT"
+ },
+ {
+  "i": 279,
+  "addr": "0xCFb11B371E6c0CED5BAc3BeE45E63C3Eef187154",
+  "name": "TapeVault",
+  "symbol": "TVBOX"
+ },
+ {
+  "i": 280,
+  "addr": "0x95AaacaA8aAECF6d215706d3E7FFF255a35c59Ed",
+  "name": "GateX",
+  "symbol": "GTX"
+ },
+ {
+  "i": 281,
+  "addr": "0xf78251b38AAC35d00cCfC5b69c2a35363bF16275",
+  "name": "TapeBrowser",
+  "symbol": "TBC"
+ },
+ {
+  "i": 282,
+  "addr": "0x8E0bb87998a9239daa79551ef7dbf78C9b0C60cF",
+  "name": "testBlonskr",
+  "symbol": "CPU"
+ },
+ {
+  "i": 283,
+  "addr": "0xaC90A95bd11eb67A2dD83Ab7ecc0Ea9B521dEF0b",
+  "name": "Covenant",
+  "symbol": "CVNT"
+ },
+ {
+  "i": 284,
+  "addr": "0x8F260Db93dFB2a0ECB4172BCb35edd18b21Ec2F3",
+  "name": "Ọnà",
+  "symbol": "ONA"
+ },
+ {
+  "i": 285,
+  "addr": "0x11DBf46B883D04537F0336d589750691c3F63C2E",
+  "name": "TapeOutScan",
+  "symbol": "TOS"
+ },
+ {
+  "i": 286,
+  "addr": "0xb4Ae4b41ba39c8EC0B6B37C3c5f89E01220aaeFc",
+  "name": "Lappenlanta",
+  "symbol": "CPU"
+ },
+ {
+  "i": 287,
+  "addr": "0xb00E17789f905234F1890C22E6C01015c10d2f54",
+  "name": "AlephTape",
+  "symbol": "ALEPH0"
+ },
+ {
+  "i": 288,
+  "addr": "0xb77DA2BE69B86f8946DaE7a17f6BC2442d1E0526",
+  "name": "OKB.2.288",
+  "symbol": "CPU"
+ },
+ {
+  "i": 289,
+  "addr": "0x0952Bf12F53419eB8AbB986d16974486b43603C9",
+  "name": "my 123",
+  "symbol": "CPU"
+ },
+ {
+  "i": 290,
+  "addr": "0xaD9AFA120434cf74e5818e786B4e13bbaf713f22",
+  "name": "my123",
+  "symbol": "CPU"
+ },
+ {
+  "i": 291,
+  "addr": "0x5749f85fB18Ec6237722861220a6199100442652",
+  "name": "my291",
+  "symbol": "CPU"
+ },
+ {
+  "i": 292,
+  "addr": "0x8A34495B5399272d91B73dcaA94e0ca824b26f40",
+  "name": "my232",
+  "symbol": "CPU"
+ },
+ {
+  "i": 293,
+  "addr": "0xa474b3824b37B18Fc1861b3828e9aba369D2A843",
+  "name": "293",
+  "symbol": "CPU"
+ },
+ {
+  "i": 294,
+  "addr": "0x664043c9b8eea46F53334a25Fc9Cf0A5835Bd1Ec",
+  "name": "294",
+  "symbol": "CPU"
+ },
+ {
+  "i": 295,
+  "addr": "0x4C760E8c3400dA102aB8e1F28771b45fe5d4656A",
+  "name": "295",
+  "symbol": "CPU"
+ },
+ {
+  "i": 296,
+  "addr": "0x81B623498Afecb13259246219cc3e6DadC2f8dC6",
+  "name": "296",
+  "symbol": "CPU"
+ },
+ {
+  "i": 297,
+  "addr": "0x6F71eadC18eBc15a485bbDf18C19Acc327a7Ce48",
+  "name": "297",
+  "symbol": "CPU"
+ },
+ {
+  "i": 298,
+  "addr": "0xEFAb6C16C4d632Be6580B46552AddADCDB925843",
+  "name": "298",
+  "symbol": "CPU"
+ },
+ {
+  "i": 299,
+  "addr": "0xb540f6cE683707504e0B50e5B71b8Fd8dEAE55CA",
+  "name": "299",
+  "symbol": "CPU"
+ },
+ {
+  "i": 300,
+  "addr": "0x9b826BD2984C2A041eE3b8f7168f2620fC5D3281",
+  "name": "TapeOutScan",
+  "symbol": "TOS"
+ },
+ {
+  "i": 301,
+  "addr": "0x12FA3aF78B22E9AC3f0afc5D2bf907601a1cA725",
+  "name": "OpenGate",
+  "symbol": "GATE"
+ },
+ {
+  "i": 302,
+  "addr": "0xCE56B1f17B7C270A0D5e0E8a097Ae5ab71D85BD5",
+  "name": "NAND Arena",
+  "symbol": "ARENA"
+ },
+ {
+  "i": 303,
+  "addr": "0xDc867bFAf8e053d3F382B487c87B3E0F9B9Bb670",
+  "name": "LaunchDNA Brand Processor",
+  "symbol": "LDNA"
+ },
+ {
+  "i": 304,
+  "addr": "0xeD3D6856B9187C25d5f51e2f85291D4362BcC61D",
+  "name": "Arcade Chips",
+  "symbol": "CHIP"
+ },
+ {
+  "i": 305,
+  "addr": "0x3B1F8bE60aD0464D6625648b5c32A092C651B380",
+  "name": "TapeIoT",
+  "symbol": "TIT"
+ },
+ {
+  "i": 306,
+  "addr": "0x1EB66F2b96F8E861b20B2F93b66c99F0ea86276E",
+  "name": "SnipeShield",
+  "symbol": "SHIELD"
+ },
+ {
+  "i": 307,
+  "addr": "0x9FcbE4974C761d361d36CEE6734e381843a072BC",
+  "name": "Reticle",
+  "symbol": "RTCL"
+ },
+ {
+  "i": 308,
+  "addr": "0x20CEC0Ca666B43e0CbCDBb50b0b6fdf6F2D7Dd13",
+  "name": "Tapebook",
+  "symbol": "TBOOK"
+ },
+ {
+  "i": 309,
+  "addr": "0x15dDb1fc7Fd55c8eDf8Bc489FB15cAf1d64290aD",
+  "name": "DeWebAppStore",
+  "symbol": "DWAS"
+ },
+ {
+  "i": 310,
+  "addr": "0x380abFD7699b59f9328b35f301b7E299b12Fc2fa",
+  "name": "test116c",
+  "symbol": "CPU"
+ },
+ {
+  "i": 311,
+  "addr": "0x35f45600706D4f316C33ab5f1225d2962960F4F0",
+  "name": "test查理斯",
+  "symbol": "CPU"
+ },
+ {
+  "i": 312,
+  "addr": "0xDa590D6758DB55576B3D2F3c51a1a736b3EE465F",
+  "name": "Tape Academy",
+  "symbol": "TA"
+ },
+ {
+  "i": 313,
+  "addr": "0xa1139f711b47a15BBec0beb86621a3aD8aa3A6B6",
+  "name": "Tapeout学院卡",
+  "symbol": "Tcard"
+ },
+ {
+  "i": 314,
+  "addr": "0x61129eCEfA9784196BE9d06C81BA3e387834f68d",
+  "name": "test5dc9",
+  "symbol": "CPU"
+ },
+ {
+  "i": 315,
+  "addr": "0x627D1f7635D83B97CE950fe6493e5395c9fFA823",
+  "name": "test0a22",
+  "symbol": "CPU"
+ },
+ {
+  "i": 316,
+  "addr": "0x2d47F60C947bbdbfd4407c03D568Cb49fDefbFC3",
+  "name": "ZERO",
+  "symbol": "ZERO"
+ },
+ {
+  "i": 317,
+  "addr": "0xfdAeE1F17D9E8A1bC32864c99Dfcf5F07E582310",
+  "name": "888",
+  "symbol": "qian宝"
+ },
+ {
+  "i": 318,
+  "addr": "0xccE46ed1eEbc853655d5009965ba3dcc1fB58801",
+  "name": "BTC",
+  "symbol": "BTC"
+ },
+ {
+  "i": 319,
+  "addr": "0xaDaC0cB68BDe2026729e2eaf5d71CA087453cb8E",
+  "name": "test03aA",
+  "symbol": "CPU"
+ },
+ {
+  "i": 320,
+  "addr": "0x684a7c64e3F6E03A24F1aCEF43e4D898070b4a85",
+  "name": "FAB",
+  "symbol": "CPU"
+ },
+ {
+  "i": 321,
+  "addr": "0x1b5da9e66A2Cd31F885F78456AF7ca4b5ed39692",
+  "name": "FabX",
+  "symbol": "Fab"
+ },
+ {
+  "i": 322,
+  "addr": "0xaCD44A23AD89F9eEc745dc9CFc21837499F4cB56",
+  "name": "FAB",
+  "symbol": "CPU"
+ },
+ {
+  "i": 323,
+  "addr": "0x87BFCa3494Aa228fF589ab9B642143A5e8c8F9a6",
+  "name": "FAB-Genisis",
+  "symbol": "CPU"
+ },
+ {
+  "i": 324,
+  "addr": "0xcAe9BF4B3e6FDE4fa087fE06dE911445c4e43f0d",
+  "name": "kekeke",
+  "symbol": "CPU"
+ },
+ {
+  "i": 325,
+  "addr": "0x9e420425B085F309B22a27d41cd75be6c22668b8",
+  "name": "FAB-Genisis",
+  "symbol": "CPU"
+ },
+ {
+  "i": 326,
+  "addr": "0x5Fe4A35E317E9207D5aF6e9FBF6B9b8eC6374a41",
+  "name": "FAB-Behemoth",
+  "symbol": "FAB"
+ },
+ {
+  "i": 327,
+  "addr": "0x6093f43ac52814B3b3b0d5a8a9ab402467cd279c",
+  "name": "Circuit Punk3D",
+  "symbol": "Circuit"
+ },
+ {
+  "i": 328,
+  "addr": "0x17811d2929f356a2FCf04207d73eF5477648CF7F",
+  "name": "TapePlayTST",
+  "symbol": "CPU"
+ },
+ {
+  "i": 329,
+  "addr": "0xBa5fc3e1A58c1a1EfBb20882F07f67Ac6d263e1F",
+  "name": "FAB-Genisis",
+  "symbol": "CPU"
+ },
+ {
+  "i": 330,
+  "addr": "0x1e79f996785029B466244866898cB10104A52235",
+  "name": "Neural AI",
+  "symbol": "NeuralAI"
+ },
+ {
+  "i": 331,
+  "addr": "0x11174f59Aaaf60F36A0E28Be3f44aB13FFd6B37e",
+  "name": "Peptide AII",
+  "symbol": "PeptAI"
+ },
+ {
+  "i": 332,
+  "addr": "0x841A2d06c76962c01Fd0aF6211A96f6AF27FD6ff",
+  "name": "BioSimulator",
+  "symbol": "BioSimul"
+ },
+ {
+  "i": 333,
+  "addr": "0xE2a6c6393b5A8B99cb481035eB8e244C66641cd7",
+  "name": "TapeDeck",
+  "symbol": "CPU"
+ },
+ {
+  "i": 334,
+  "addr": "0x00586A4C37039aCbFC6aC135cAdd49367ABf390A",
+  "name": "FAB-Genisis",
+  "symbol": "CPU"
+ },
+ {
+  "i": 335,
+  "addr": "0x6ff06e67736ee78E97fd67B9fde78256cea74eD3",
+  "name": "testDp大鹏",
+  "symbol": "CPU"
+ },
+ {
+  "i": 336,
+  "addr": "0x4Dc4c4D800f9c26C7c15f5012c22e4003a50DBDE",
+  "name": "test芯火",
+  "symbol": "CPU"
+ },
+ {
+  "i": 337,
+  "addr": "0xDB12D8c3ACf8b5567079b1d7A887322e0FD4E543",
+  "name": "tapeout",
+  "symbol": "CPU"
+ },
+ {
+  "i": 338,
+  "addr": "0x6F825D3aF279B80222E17630c4d1D580861bd1c3",
+  "name": "TapeXO",
+  "symbol": "TXO"
+ },
+ {
+  "i": 339,
+  "addr": "0xb4600854f1f4F2b8675FFFC4a0014C8E06e3eFb6",
+  "name": "test何鸿燊",
+  "symbol": "CPU"
+ },
+ {
+  "i": 340,
+  "addr": "0x9de448A1CE9537d24199B3b5355239d73aA6F591",
+  "name": "BBBFi TapeGuard",
+  "symbol": "BBBTG"
+ },
+ {
+  "i": 341,
+  "addr": "0x5BdE463d103361541a013f6fb01AE35a701Db03b",
+  "name": "test7a3e",
+  "symbol": "CPU"
+ },
+ {
+  "i": 342,
+  "addr": "0x8811bFe339e752f7012488363c69dcdF643cF044",
+  "name": "V64",
+  "symbol": "CPUV64"
+ },
+ {
+  "i": 343,
+  "addr": "0x7089b657D4D804df8cf8ACed6aC48FD3c7F4A64f",
+  "name": "testf541",
+  "symbol": "CPU"
+ },
+ {
+  "i": 344,
+  "addr": "0x5FE2caeccED2f8c31Ef73BbB0f0cee03F9bEd279",
+  "name": "testtheWho",
+  "symbol": "CPU"
+ },
+ {
+  "i": 345,
+  "addr": "0xd1ea1dc6a90A3D4A02967a96b95DA65BAc51B6B3",
+  "name": "TCP Test",
+  "symbol": "TCPT"
+ },
+ {
+  "i": 346,
+  "addr": "0xE8E7Db5eB74DBD0076B4533a57E2658842986D86",
+  "name": "test邪恶大薯条",
+  "symbol": "CPU"
+ },
+ {
+  "i": 347,
+  "addr": "0x456501a341dd75C01B68Ffe7461434136B5bCf7d",
+  "name": "TapeDog",
+  "symbol": "TD"
+ },
+ {
+  "i": 348,
+  "addr": "0x61b5eb0BfB15c2aA00923AC77996Fc9210a87617",
+  "name": "TapeMeme",
+  "symbol": "TM"
+ },
+ {
+  "i": 349,
+  "addr": "0x59A6F2D219D2aD759eBB44cB63A32105eAb62A33",
+  "name": "TapeShin",
+  "symbol": "TS"
+ },
+ {
+  "i": 350,
+  "addr": "0xB9BC7F432873e28F3974190949B994c5aD53186d",
+  "name": "TapeShib",
+  "symbol": "TS"
+ },
+ {
+  "i": 351,
+  "addr": "0xCCDc6D6a735453AAAF0EeFFF50E06c13c7113d7A",
+  "name": "TapePepe",
+  "symbol": "TP"
+ },
+ {
+  "i": 352,
+  "addr": "0xcA57BB70451De1188299Ee8BE35341EA113e7ae1",
+  "name": "B神",
+  "symbol": "B神"
+ },
+ {
+  "i": 353,
+  "addr": "0xB5fDc76d9E06539507d83aFB2ddcDdceba483B11",
+  "name": "TapeX",
+  "symbol": "TX"
+ },
+ {
+  "i": 354,
+  "addr": "0x3eF052277Ce24838A0cdDFAC915039B89cbcc783",
+  "name": "My hero",
+  "symbol": "CPU"
+ },
+ {
+  "i": 355,
+  "addr": "0xA05c115130BaD6bE486B9aF8F4B52a5Cd02B5541",
+  "name": "test72F9",
+  "symbol": "CPU"
+ },
+ {
+  "i": 356,
+  "addr": "0x73ACcf8Cb9e63cf1B3B184eD0373A9326AcAF02d",
+  "name": "rrr",
+  "symbol": "CPU"
+ },
+ {
+  "i": 357,
+  "addr": "0x467e87F876A71DAA909207A75Cd19AC08a8489Ac",
+  "name": "testweb3xJQ",
+  "symbol": "CPU"
+ },
+ {
+  "i": 358,
+  "addr": "0x3d6AD28af0bDbED18799a3d4F10bCd80f1f9d175",
+  "name": "LONG",
+  "symbol": "LONG"
+ },
+ {
+  "i": 359,
+  "addr": "0xF3CF032fd1e966Ef275982F22ce0371Ad77a1523",
+  "name": "TapeOracle",
+  "symbol": "CPU"
+ },
+ {
+  "i": 360,
+  "addr": "0xaCc6Eaa49dfd7aFE1C60EE62082FDf922E1BE08F",
+  "name": "龙芯",
+  "symbol": "龙芯"
+ },
+ {
+  "i": 361,
+  "addr": "0x14b16Df60b284119b444c6becB268E3e7d41CeB1",
+  "name": "麒麟",
+  "symbol": "麒麟"
+ },
+ {
+  "i": 362,
+  "addr": "0x78AA8BcDe136f86aE6423d1Aeb3dFE685DfFc0A5",
+  "name": "TapeAI",
+  "symbol": "AI"
+ },
+ {
+  "i": 363,
+  "addr": "0x906654113F573480DcA4e142E604AE0D83eF0AE6",
+  "name": "bembem来bem",
+  "symbol": "BBLB"
+ },
+ {
+  "i": 364,
+  "addr": "0xDfc1abF794eF40B9EEEBA1d875E7ab2b21a0a146",
+  "name": "TapeWeave",
+  "symbol": "TWAVE"
+ },
+ {
+  "i": 365,
+  "addr": "0xF5c2bca1f38C6861F6d1303c0CbE840671ae4298",
+  "name": "TapeOutSpace-BEM-DRAW",
+  "symbol": "BDRAW"
+ },
+ {
+  "i": 366,
+  "addr": "0x3A653ed27758aB0B18F4A21261643a321f32CeF8",
+  "name": "testB2f5",
+  "symbol": "CPU"
+ },
+ {
+  "i": 367,
+  "addr": "0xf50a6fBDf21db0B5D2E324dFE04D73bbA5c3F534",
+  "name": "tapebot",
+  "symbol": "CPU"
+ },
+ {
+  "i": 368,
+  "addr": "0x93f064Bf369a35d283EEE57a24Ef920F08456188",
+  "name": "TapeEtch",
+  "symbol": "CPU"
+ },
+ {
+  "i": 369,
+  "addr": "0xC53Cf72273DAD1A93333792998Cb51BC086d7A70",
+  "name": "FAB-Genisis",
+  "symbol": "CPU"
+ },
+ {
+  "i": 370,
+  "addr": "0x8ceEDE944b723bd83c6b4c72B81bF0b50be02523",
+  "name": "FAB-Genisis 矿机",
+  "symbol": "CPU"
+ },
+ {
+  "i": 371,
+  "addr": "0x38c67c73FB3121b11ef3144ac61a22C71eB2727D",
+  "name": "官方矿机",
+  "symbol": "CPU"
+ },
+ {
+  "i": 372,
+  "addr": "0xdD246Ea4dDcF2E851db4853610b0c7fd0a185544",
+  "name": "tapepaper",
+  "symbol": "taper"
+ },
+ {
+  "i": 373,
+  "addr": "0xefD3697f25d5B6B130FEc1071dc0437d5d120458",
+  "name": "Tapeai",
+  "symbol": "Tapeai"
+ },
+ {
+  "i": 374,
+  "addr": "0xb99C7388B6426367e496e902174a631F640729AA",
+  "name": "Q-Gate",
+  "symbol": "Q-Gate"
+ },
+ {
+  "i": 375,
+  "addr": "0x8b312977adDdc037ed89769d38Bc92ec9A6f1A6d",
+  "name": "test-p",
+  "symbol": "CPU"
+ },
+ {
+  "i": 376,
+  "addr": "0x801D91fd7859344672eEfEeEb8730F22Aa817B08",
+  "name": "BEM Pay",
+  "symbol": "BEMPAY"
+ },
+ {
+  "i": 377,
+  "addr": "0x528A8AF0341F487a9ca9B7A89D577Bdfcc72D1A7",
+  "name": "东东",
+  "symbol": "东东"
+ },
+ {
+  "i": 378,
+  "addr": "0x4A69Ef78815304357B9821e15F03a475B2caD4f5",
+  "name": "11",
+  "symbol": "11"
+ },
+ {
+  "i": 379,
+  "addr": "0x9A9789f68D08B85097D849662fc42696729ad43C",
+  "name": "22",
+  "symbol": "22"
+ },
+ {
+  "i": 380,
+  "addr": "0x5afb4cb9da5977C9fF5F42827FC7A6a1159e574e",
+  "name": "test8B64",
+  "symbol": "CPU"
+ },
+ {
+  "i": 381,
+  "addr": "0x45b5Fe077803049F218c75b3308BaD1EA27726f1",
+  "name": "test230c",
+  "symbol": "CPU"
+ },
+ {
+  "i": 382,
+  "addr": "0xdc76f123838b5398A173D215a2c8338Ad189C9a8",
+  "name": "Tape Pool Policy",
+  "symbol": "TPPOL"
+ },
+ {
+  "i": 383,
+  "addr": "0x6DC1Bd6C4ac1ECD6723eDd3BbB038a8169c1E2cB",
+  "name": "TapeSeal",
+  "symbol": "CPU"
+ },
+ {
+  "i": 384,
+  "addr": "0xd9966c71E49Db41cf74Cca0c5555936857208C32",
+  "name": "TESSM",
+  "symbol": "TSM"
+ },
+ {
+  "i": 385,
+  "addr": "0x92F9d2561b7B02a3d59365336ac42419D13F5e8a",
+  "name": "TapeRover",
+  "symbol": "TROV"
+ },
+ {
+  "i": 386,
+  "addr": "0x3564D2808AD3029B4963C4fe39af1F781221250F",
+  "name": "TapeCurator",
+  "symbol": "TapeC"
+ },
+ {
+  "i": 387,
+  "addr": "0x192e074521A6EF0DA110E08A9d78561D1b2C7F55",
+  "name": "Cargo S1",
+  "symbol": "CGO1"
+ },
+ {
+  "i": 388,
+  "addr": "0x9700EdC404F60c0a89Bd7FdC3F2D71FAeC7d3dE5",
+  "name": "TapeRover V2",
+  "symbol": "TROV2"
+ },
+ {
+  "i": 389,
+  "addr": "0xE1e050AFC903ad82907C512D104b45DB285e76EF",
+  "name": "Tape-station",
+  "symbol": "TAS"
+ },
+ {
+  "i": 390,
+  "addr": "0xBC108c9cA82E7Ae8eCE5Bf2188f0B3D30560071c",
+  "name": "test888C",
+  "symbol": "CPU"
+ },
+ {
+  "i": 391,
+  "addr": "0x06c6100a5875762163FE6D63e3a9Ba79B2652F35",
+  "name": "Live Lab",
+  "symbol": "LIVE"
+ },
+ {
+  "i": 392,
+  "addr": "0xCEc6A21047a6F48abe303Eed220Ee636C79f849a",
+  "name": "Gatekeepers",
+  "symbol": "CPU"
+ },
+ {
+  "i": 393,
+  "addr": "0x77e38eecA243009C8E0F4397851E0c25df707D1a",
+  "name": "GAME-393",
+  "symbol": "GAME"
+ },
+ {
+  "i": 394,
+  "addr": "0x0af2e2143D94FF6A53adbde428D9528b159e8379",
+  "name": "TapePaper",
+  "symbol": "CPU"
+ },
+ {
+  "i": 395,
+  "addr": "0x603661EF64F685006335c20B239904864a3C1E6e",
+  "name": "GAME-395",
+  "symbol": "GAME"
+ },
+ {
+  "i": 396,
+  "addr": "0x632910a79EeE7fA99e99695510aA95dDee6ef771",
+  "name": "Fizzl",
+  "symbol": "FIZZL"
+ },
+ {
+  "i": 397,
+  "addr": "0x34fd3c870DEd61b264e3E7062163EA4539F79998",
+  "name": "Tapee",
+  "symbol": "TPE"
+ },
+ {
+  "i": 398,
+  "addr": "0xdd7F8983f80B77AE3a49FA94f0096B9c6baa6398",
+  "name": "Rug Checker",
+  "symbol": "RUGC"
+ },
+ {
+  "i": 399,
+  "addr": "0xBc64d6cd3DCecf9e6657Ed50577a2908d9681e2d",
+  "name": "Tapeideals",
+  "symbol": "Cpu"
+ },
+ {
+  "i": 400,
+  "addr": "0xF9bBdc7f678eb3A49D338ffAcDaaD9339de50a0F",
+  "name": "GAME-400",
+  "symbol": "GAME"
+ },
+ {
+  "i": 401,
+  "addr": "0x9b3b7C092832380de163Bdf63c35dAeE96922Ced",
+  "name": "test25bD",
+  "symbol": "CPU"
+ },
+ {
+  "i": 402,
+  "addr": "0x0C7E6BE748B0a0819e5F624bC3BdAaD07DC3Ac8E",
+  "name": "TapeLaunch Container",
+  "symbol": "TLC"
+ },
+ {
+  "i": 403,
+  "addr": "0x5Ee459f94DAebC081E6fACcEd319E624b53FA641",
+  "name": "testa440",
+  "symbol": "CPU"
+ },
+ {
+  "i": 404,
+  "addr": "0x2C078e46aa9fF9dc01aa2B8D0a53f06206654608",
+  "name": "MY 1234",
+  "symbol": "4324"
+ },
+ {
+  "i": 405,
+  "addr": "0x9b600376fF292Ea1561926759153071a27e9e8fA",
+  "name": "testB320",
+  "symbol": "CPU"
+ },
+ {
+  "i": 406,
+  "addr": "0x8C7b2D9394E9551469fb6376503Ad9c38C46D111",
+  "name": "TapeLaunch Container",
+  "symbol": "TLC"
+ },
+ {
+  "i": 407,
+  "addr": "0xf1759EC632D533f7dA3836e4c48389525332E235",
+  "name": "TapeLaunch Container",
+  "symbol": "TLC"
+ },
+ {
+  "i": 408,
+  "addr": "0xd4c5f12A56C646319B4Be6dE7135cf47B0239F08",
+  "name": "TapeDeckNFT",
+  "symbol": "TDNFT"
+ },
+ {
+  "i": 409,
+  "addr": "0x39E44DbA62811E87fDe122CA4d6c082568a384D0",
+  "name": "TapeFun",
+  "symbol": "TFUN"
+ },
+ {
+  "i": 410,
+  "addr": "0x423446EEFAa885B804C7bD9B0bdD130cE2Ee00B5",
+  "name": "TapeReel",
+  "symbol": "TRL"
+ },
+ {
+  "i": 411,
+  "addr": "0xB27Ce8876CC0988F2D589B0B1D2886caA1002B09",
+  "name": "GAME-411",
+  "symbol": "GAME"
+ },
+ {
+  "i": 412,
+  "addr": "0x59dB5c98eE29635Ad400E428e64813d9E9831C0d",
+  "name": "Miaomiao Land",
+  "symbol": "MIAO"
+ },
+ {
+  "i": 413,
+  "addr": "0xfdBAb05882Fad8556e4f64f74e8532e95CcE7CAc",
+  "name": "ProofDrop Draw",
+  "symbol": "PDD"
+ },
+ {
+  "i": 414,
+  "addr": "0x9e2849c04A513FE64db07521cBE52d078d905c0E",
+  "name": "PULSE Financial Indicators",
+  "symbol": "PULSE"
+ },
+ {
+  "i": 415,
+  "addr": "0x80ECc880FD2F97d412D12283f194AADb5dF69C20",
+  "name": "testtest",
+  "symbol": "testtest"
+ },
+ {
+  "i": 416,
+  "addr": "0x38c0B4FA0Cd021da60380914FB5Fc1EEE8214576",
+  "name": "44",
+  "symbol": "44"
+ },
+ {
+  "i": 417,
+  "addr": "0x99081e1D0CE916Cd5b2c53e769DFC3B000BFE9A4",
+  "name": "Sillu",
+  "symbol": "SILLU"
+ },
+ {
+  "i": 418,
+  "addr": "0xdE64a1584D6389D27318239DC5d6f58b0AeD52A3",
+  "name": "TapeFly",
+  "symbol": "FLY"
+ },
+ {
+  "i": 419,
+  "addr": "0xf70d324Da8C1C4Cb0dE3FF147E53E7E9db543c4e",
+  "name": "Lingxi",
+  "symbol": "LINGXI"
+ },
+ {
+  "i": 420,
+  "addr": "0xCcf8d1DbE905236E1B44264cc359e9dE0A2e3FE6",
+  "name": "TapeAI Agent 规则电路（试用）",
+  "symbol": "TAGENT-TEST"
+ },
+ {
+  "i": 421,
+  "addr": "0xDacFcC81Ea54761064bb5F97A32663499BBD4e69",
+  "name": "TapeAI Agent 规则电路",
+  "symbol": "TAGENT"
+ },
+ {
+  "i": 422,
+  "addr": "0x550992f2dC407BfFDd82c516C0984dc5e00B37d3",
+  "name": "Chipet Heart",
+  "symbol": "CHIP"
+ },
+ {
+  "i": 423,
+  "addr": "0x0f096F9669b082Df098Db16157Aeb848BD59d504",
+  "name": "Forkcast",
+  "symbol": "FCST"
+ },
+ {
+  "i": 424,
+  "addr": "0xb57b56034e2dc25161e2512CfC40b24EA3bee1Fb",
+  "name": "ViperX Risk Guardian",
+  "symbol": "VXRG"
+ },
+ {
+  "i": 425,
+  "addr": "0x1900801e311184063b9d9C119C9D98AA4950E12c",
+  "name": "Payproof",
+  "symbol": "PAYP"
+ },
+ {
+  "i": 426,
+  "addr": "0x804F00c9FDecBF32C38a73D6b304617D292DcE0f",
+  "name": "Cada Caso",
+  "symbol": "CASO"
+ },
+ {
+  "i": 427,
+  "addr": "0xc70d5367efa509cb151eC532Fe10e763Cb09a147",
+  "name": "TapeRelay",
+  "symbol": "CPU"
+ },
+ {
+  "i": 428,
+  "addr": "0xdE6a45C9A4F7986c2491753A5Ad6E464BC2fD334",
+  "name": "TapeRelay",
+  "symbol": "TapeRelay"
+ },
+ {
+  "i": 429,
+  "addr": "0xAc1D301231ab8F9dcf516AE5030e202883E8eF4d",
+  "name": "TapeOut Space",
+  "symbol": "TOS"
+ },
+ {
+  "i": 430,
+  "addr": "0x484f232CdDF96E57F40527D947cbB67eb99F5AB8",
+  "name": "TapeFly",
+  "symbol": "FLY"
+ },
+ {
+  "i": 431,
+  "addr": "0xb325b72EaBb03B3f6FE1eEAd6BCbF31796c394da",
+  "name": "Deweb Desk",
+  "symbol": "CPU"
+ },
+ {
+  "i": 432,
+  "addr": "0x646B3c54EF46dc432025367e923610479f3e78f7",
+  "name": "Deweb Desk",
+  "symbol": "CPU"
+ },
+ {
+  "i": 433,
+  "addr": "0x34efCc0a3191A48Feec787252E6d817b063A4017",
+  "name": "StockRun",
+  "symbol": "STKRN"
+ },
+ {
+  "i": 434,
+  "addr": "0x9C5BDCB1b6c2AFFc3863b08CDe0D2bbb2D7B7fCE",
+  "name": "Tavarov Pay rules",
+  "symbol": "TVPAY"
+ },
+ {
+  "i": 435,
+  "addr": "0x3728a5dfE596F6bF7309cA911e61ecaC9b0b6813",
+  "name": "Latch Policy",
+  "symbol": "LATCHP"
+ },
+ {
+  "i": 436,
+  "addr": "0xCc42b53B967F341534F285010F4ffF67107B958a",
+  "name": "Stamp",
+  "symbol": "STMP"
+ },
+ {
+  "i": 437,
+  "addr": "0xDd6BB6fbda8ee867EF838bbE56ebA7d1EcC2c2f4",
+  "name": "Pago",
+  "symbol": "PAGO"
+ },
+ {
+  "i": 438,
+  "addr": "0xd47C1A47d809438d66fd472cd2A30392ace4e581",
+  "name": "Voxro",
+  "symbol": "VOXR"
+ },
+ {
+  "i": 439,
+  "addr": "0x2AADaaab1Fc7881374B1Fc20229d8Fb00AeFa581",
+  "name": "Buoy",
+  "symbol": "BUOY"
+ },
+ {
+  "i": 440,
+  "addr": "0x523db7bacD35a6EFc384367D66AEC1CBA07a4A05",
+  "name": "Atropyle",
+  "symbol": "ATRO"
+ },
+ {
+  "i": 441,
+  "addr": "0xf51fb89babe6280b6a6Dc698e38B34909076DC2E",
+  "name": "COIN-OP",
+  "symbol": "COINOP"
+ },
+ {
+  "i": 442,
+  "addr": "0x64De6eA63Eb3AFe65E4026BF03911cb7aAa6e43f",
+  "name": "Bensin",
+  "symbol": "BNSN"
+ },
+ {
+  "i": 443,
+  "addr": "0x78e0E9f8898161792b34118c966A5674c3960f49",
+  "name": "Kavren",
+  "symbol": "KVRN"
+ },
+ {
+  "i": 444,
+  "addr": "0x4D5Bf68e1362046B0281b9bA678345b7FD2aAa5c",
+  "name": "Levra",
+  "symbol": "LEVRA"
+ },
+ {
+  "i": 445,
+  "addr": "0x80bf3Aa74171b3711b5946D9F39b84F464B4CC0B",
+  "name": "Fundry",
+  "symbol": "FNDRY"
+ },
+ {
+  "i": 446,
+  "addr": "0xfa26a54869bDFAfD084b281fbb74f9C980fd5b85",
+  "name": "TapeShop",
+  "symbol": "SHOP"
+ },
+ {
+  "i": 447,
+  "addr": "0xb2A4c175f3e30Aab59A23BCA94d71A493f2742DC",
+  "name": "Slowfront demo site",
+  "symbol": "SFDEMO"
+ },
+ {
+  "i": 448,
+  "addr": "0xc849714d70A5c1bE8A456C47c644fe90D5B1625C",
+  "name": "TapeFour CPU",
+  "symbol": "C4CPU"
+ },
+ {
+  "i": 449,
+  "addr": "0x06Ba166258a89a26801C57193c4c3bb21bBeaCDb",
+  "name": "Gris",
+  "symbol": "GRIS"
+ },
+ {
+  "i": 450,
+  "addr": "0x3219771F4934e4B93e06F971fB491B3b472Ef089",
+  "name": "FlapOut Brains",
+  "symbol": "FLAPB"
+ },
+ {
+  "i": 451,
+  "addr": "0x5A0E4F5936C6E4d9ce617C81e7e53F5a2d2104Fd",
+  "name": "Certified by Circuit",
+  "symbol": "CERT"
+ },
+ {
+  "i": 452,
+  "addr": "0x9022b84BAaD1e227433Cb0Df32Bc70D2d9c8873b",
+  "name": "Certified by Circuit",
+  "symbol": "CERT"
+ },
+ {
+  "i": 453,
+  "addr": "0x215a67c3495BdAAaA9D7294399c9635582d6FfcB",
+  "name": "ExitProof Guard",
+  "symbol": "EXITP"
+ },
+ {
+  "i": 454,
+  "addr": "0x3A49E01c0080FF9F99B5Df164e7ac27941836603",
+  "name": "DeSpell Pool Judgment",
+  "symbol": "DSPJ"
+ },
+ {
+  "i": 455,
+  "addr": "0xDFd3A2BB3a0B8bCDEBCD2230671c0af335b6A322",
+  "name": "TapeFly Research",
+  "symbol": "TFR"
+ },
+ {
+  "i": 456,
+  "addr": "0x6Eac4d5CA7fC219bFeaa3770B8A1df640130bDD3",
+  "name": "Lucky",
+  "symbol": "TT"
+ },
+ {
+  "i": 457,
+  "addr": "0xdf516349D0bE42A49De66F7B343867b2808585F9",
+  "name": "testd90E",
+  "symbol": "CPU"
+ },
+ {
+  "i": 458,
+  "addr": "0xC918A6B688494CaAE83DAeDE5EA0B643EfABF1fd",
+  "name": "TapeVeil",
+  "symbol": "CPU"
+ },
+ {
+  "i": 459,
+  "addr": "0x9BD1D2F2e43509B4CfB054dF5456792291BD98a4",
+  "name": "Tape3in1",
+  "symbol": "CPU"
+ },
+ {
+  "i": 460,
+  "addr": "0xc97aC85B6364B3b20101E4dF198FEEDf648183fC",
+  "name": "youtape",
+  "symbol": "youtape"
+ },
+ {
+  "i": 461,
+  "addr": "0x099004AAf7142FB7AD849C4714Cf943583Bca773",
+  "name": "CircuitWill",
+  "symbol": "CWILL"
+ },
+ {
+  "i": 462,
+  "addr": "0xC82703588168CbBFBAdf53044FA74284a071919e",
+  "name": "TapeBounty CPU",
+  "symbol": "TBNTY"
+ },
+ {
+  "i": 463,
+  "addr": "0x2e9Cf41782e094Eb954f59cB0F3713C5f5fDF611",
+  "name": "testa39a",
+  "symbol": "CPU"
+ },
+ {
+  "i": 464,
+  "addr": "0xC24719a7F476898a72080B03aB77FF609114f8b5",
+  "name": "HATCHIP Chips",
+  "symbol": "HTCHIP"
+ },
+ {
+  "i": 465,
+  "addr": "0x35C6EcB626f32663Ad3B11d4312cec17e6b854A6",
+  "name": "Chess Arena",
+  "symbol": "CHESS"
+ },
+ {
+  "i": 466,
+  "addr": "0xe438C515597A446F305Ce52D5AA240CA00db2143",
+  "name": "Darwin",
+  "symbol": "DRWN"
+ },
+ {
+  "i": 467,
+  "addr": "0xF85aC9B76E5053Ec092935FA3EADA6eB09b46578",
+  "name": "Sirocco",
+  "symbol": "SRCO"
+ },
+ {
+  "i": 468,
+  "addr": "0x7063174C5e69badD8B98B9dEc2a538cfFbaC4C7a",
+  "name": "Latchkey Policy",
+  "symbol": "LATCH"
+ },
+ {
+  "i": 469,
+  "addr": "0xbA2Bdac7D42d1B141Cf43e8b5D0A9ffB19fc91C0",
+  "name": "TapeID",
+  "symbol": "TAPEID"
+ },
+ {
+  "i": 470,
+  "addr": "0x9515C120004Bd435361F9e179247656EF3c19f8E",
+  "name": "Two-Factor Gate",
+  "symbol": "TFG"
+ },
+ {
+  "i": 471,
+  "addr": "0x9B16D890Db307403a432cB5357C57B70A886a6c5",
+  "name": "TapeVeil",
+  "symbol": "TVGATE"
+ },
+ {
+  "i": 472,
+  "addr": "0x8F263D4f4Dd95432132b6062fbEa89a01464425e",
+  "name": "Delve Foundry",
+  "symbol": "DLV"
+ },
+ {
+  "i": 473,
+  "addr": "0x82a4E3c07FA0a95AACA99C2296986416dbE08f17",
+  "name": "AdPact",
+  "symbol": "ADPT"
+ },
+ {
+  "i": 474,
+  "addr": "0xDd3F87Ef37e0CA4f04431eB70D8Ecb9227f4e82f",
+  "name": "TapeEarn",
+  "symbol": "TEARN"
+ },
+ {
+  "i": 475,
+  "addr": "0x4Cf4eDeA8d17635dE3289AfE6D32E884Cea93937",
+  "name": "Luckwire",
+  "symbol": "LUCK"
+ },
+ {
+  "i": 476,
+  "addr": "0xB57A16b229594393D6aed95FD3279442c470De8d",
+  "name": "TapeGate",
+  "symbol": "TGATE"
+ },
+ {
+  "i": 477,
+  "addr": "0x9895e95819aC9f2F17cE8c646BA0E1081E4E677A",
+  "name": "testd331",
+  "symbol": "CPU"
+ },
+ {
+  "i": 478,
+  "addr": "0x5817B9CD1c6Bff45934f4C184734be5d95e20E5A",
+  "name": "Xing",
+  "symbol": "XING"
+ },
+ {
+  "i": 479,
+  "addr": "0x8d574785BF20248F6343ADa7E651f798Cd7d98a1",
+  "name": "AgentLock",
+  "symbol": "ALOCK"
+ },
+ {
+  "i": 480,
+  "addr": "0x751De312a6B3731e4FAECDa8a2d631c91a6673FD",
+  "name": "Leash Policy",
+  "symbol": "LSHP"
+ },
+ {
+  "i": 481,
+  "addr": "0x40Da653a117849622de158a74a3D9DFD27C66E4a",
+  "name": "ANNEAL",
+  "symbol": "ANL"
+ },
+ {
+  "i": 482,
+  "addr": "0x7fB561c16E62D0135E366E2A0e38351979AF1b0d",
+  "name": "Tape6502",
+  "symbol": "T6502"
+ },
+ {
+  "i": 483,
+  "addr": "0x6abE25E14FF2065aca6De6B6Cb8c6b3FA877B3DA",
+  "name": "TapeLaunch Container",
+  "symbol": "TLC"
+ },
+ {
+  "i": 484,
+  "addr": "0xbDc0449eeEc58b4B3eA4Cc29BF1D2e232187Fbef",
+  "name": "CircuitPolicy Gates",
+  "symbol": "CPGATE"
+ }
+]

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TapeOut Lens — On-chain circuit intelligence for X Layer</title>
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.0/dist/ethers.umd.min.js"></script>
+<style>
+  :root { --bg:#0b0e14; --panel:#12161f; --panel2:#171c28; --line:#232a3a; --text:#e8ecf3; --muted:#9aa4b8; --accent:#5eead4; --accent2:#38bdf8; --pass:#34d399; --fail:#f87171; --warn:#fbbf24; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.55; }
+  .wrap { max-width:1060px; margin:0 auto; padding:28px 18px 60px; }
+  header { display:flex; flex-wrap:wrap; gap:14px; align-items:flex-end; justify-content:space-between; margin-bottom:18px; }
+  h1 { font-size:30px; letter-spacing:-.5px; }
+  h1 span { color:var(--accent); }
+  .sub { color:var(--muted); max-width:640px; font-size:15px; }
+  .badge { display:inline-block; font-size:12px; border:1px solid var(--line); border-radius:999px; padding:4px 10px; color:var(--muted); }
+  .badge b { color:var(--accent); font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:18px 0; }
+  @media(max-width:760px){ .grid{ grid-template-columns:repeat(2,1fr);} }
+  .stat { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; }
+  .stat .k { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+  .stat .v { font-size:22px; font-weight:700; margin-top:4px; word-break:break-all; }
+  .stat .v small { font-size:12px; color:var(--muted); font-weight:400; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:20px; margin-bottom:16px; }
+  h2 { font-size:19px; margin-bottom:6px; }
+  .hint { color:var(--muted); font-size:13.5px; margin-bottom:14px; }
+  .sim { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  @media(max-width:760px){ .sim{ grid-template-columns:repeat(2,1fr);} }
+  label { display:block; font-size:12px; color:var(--muted); margin-bottom:5px; }
+  input[type=number], input[type=text] { width:100%; background:#0d1119; border:1px solid var(--line); color:var(--text); border-radius:10px; padding:10px 12px; font-size:15px; outline:none; }
+  input:focus { border-color:var(--accent); }
+  .btn { background:var(--accent); color:#04211b; border:0; border-radius:10px; padding:12px 18px; font-weight:700; font-size:15px; cursor:pointer; }
+  .btn:hover { filter:brightness(1.08); }
+  .btn.ghost { background:transparent; color:var(--text); border:1px solid var(--line); font-weight:600; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:14px; }
+  .results { margin-top:16px; display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  @media(max-width:760px){ .results{ grid-template-columns:repeat(2,1fr);} }
+  .rc { border:1px solid var(--line); border-radius:12px; padding:12px; background:var(--panel2); }
+  .rc .t { font-size:13px; color:var(--muted); }
+  .rc .s { font-size:20px; font-weight:800; margin-top:4px; }
+  .rc .s.pass { color:var(--pass); } .rc .s.fail { color:var(--fail); }
+  .rc .d { font-size:12px; color:var(--muted); margin-top:2px; }
+  .verdict { margin-top:14px; border-radius:12px; padding:14px; font-weight:700; font-size:16px; }
+  .verdict.pass { background:rgba(52,211,153,.12); border:1px solid rgba(52,211,153,.4); color:var(--pass); }
+  .verdict.fail { background:rgba(248,113,113,.10); border:1px solid rgba(248,113,113,.4); color:var(--fail); }
+  .verdict .sub2 { font-weight:400; font-size:13px; color:var(--muted); margin-top:4px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+  td.num { font-variant-numeric:tabular-nums; }
+  a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+  a:hover { text-decoration:underline; }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.5px; }
+  .pill { display:inline-block; font-size:11px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  .pill.ok { color:var(--pass); border-color:rgba(52,211,153,.4); }
+  .pill.no { color:var(--fail); border-color:rgba(248,113,113,.4); }
+  .pager { display:flex; gap:8px; align-items:center; margin-top:12px; }
+  .muted { color:var(--muted); }
+  .small { font-size:12.5px; }
+  .kv { display:grid; grid-template-columns:170px 1fr; gap:6px 12px; font-size:14px; }
+  .kv dt { color:var(--muted); } .kv dd { word-break:break-all; }
+  footer { color:var(--muted); font-size:12.5px; margin-top:8px; }
+  .err { color:var(--fail); font-size:13px; margin-top:10px; }
+  .ok { color:var(--pass); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>TapeOut <span>Lens</span></h1>
+      <p class="sub">On-chain circuit intelligence for X Layer. Browse every TapeOut processor, resolve any circuit to its container, and run the live ViperX risk circuits — real NAND logic, evaluated on-chain, no wallet needed.</p>
+    </div>
+    <div><span class="badge">X Layer mainnet · chain <b>196</b> · <span id="liveBlock">…</span></span></div>
+  </header>
+
+  <div class="grid">
+    <div class="stat"><div class="k">Processors (CPUs)</div><div class="v" id="statCount">…</div></div>
+    <div class="stat"><div class="k">Factory</div><div class="v small mono" id="statFactory">0x1f09…0761</div></div>
+    <div class="stat"><div class="k">Featured processor</div><div class="v" style="font-size:16px">ViperX Risk Guardian <small>#424 · VXRG</small></div></div>
+    <div class="stat"><div class="k">Reads</div><div class="v" style="font-size:16px">100% on-chain <small>· no wallet · no signing</small></div></div>
+  </div>
+
+  <section id="simulator">
+    <h2>Live risk-circuit simulator — ViperX Risk Guardian (#424)</h2>
+    <p class="hint">Every trade on ViperX must pass four TapeOut NAND circuits on X Layer mainnet. Enter a trade below and Lens evaluates the <b>real on-chain circuits</b> (processor <span class="mono">0xb57b…e1Fb</span>, circuits 1–4) with a read-only <span class="mono">eval()</span> call. No wallet, no transaction, no gas.</p>
+    <div class="sim">
+      <div><label>Leverage (×) — max 20.00×</label><input id="inLev" type="number" min="0" step="0.01" value="5"></div>
+      <div><label>Slippage (%) — max 2.00%</label><input id="inSlip" type="number" min="0" step="0.01" value="1.5"></div>
+      <div><label>Drawdown (%) — max 25.00%</label><input id="inDd" type="number" min="0" step="0.01" value="20"></div>
+      <div><label>Cooldown (seconds) — min 10s</label><input id="inCd" type="number" min="0" step="1" value="15"></div>
+    </div>
+    <div class="row">
+      <button class="btn" id="btnEval">Evaluate on-chain</button>
+      <button class="btn ghost" id="btnSafe">Preset: safe trade</button>
+      <button class="btn ghost" id="btnRisky">Preset: risky trade</button>
+      <span class="muted small" id="evalStatus"></span>
+    </div>
+    <div id="simOut"></div>
+  </section>
+
+  <section id="explorer">
+    <h2>Processor explorer</h2>
+    <p class="hint">All processors from the TapeOut factory on X Layer, newest first. Data is read live from the chain (factory <span class="mono">cpuAt()</span> + <span class="mono">name()</span> / <span class="mono">symbol()</span>). Click a row for details.</p>
+    <div class="row" style="margin-top:0">
+      <input id="jumpCpu" type="number" min="0" placeholder="Jump to CPU #" style="max-width:170px">
+      <button class="btn ghost" id="btnJump">Go</button>
+      <span class="muted small" id="pageInfo"></span>
+    </div>
+    <div style="overflow-x:auto; margin-top:12px">
+    <table>
+      <thead><tr><th>#</th><th>Name</th><th>Symbol</th><th>Processor contract</th><th></th></tr></thead>
+      <tbody id="procRows"><tr><td colspan="5" class="muted">Loading processors…</td></tr></tbody>
+    </table>
+    </div>
+    <div class="pager">
+      <button class="btn ghost" id="btnPrev">← Newer</button>
+      <button class="btn ghost" id="btnNext">Older →</button>
+      <span class="muted small">Page <span id="pg">1</span> · 20 per page</span>
+    </div>
+    <div id="procDetail" style="margin-top:16px"></div>
+  </section>
+
+  <section id="lookup">
+    <h2>Circuit lookup — name → container</h2>
+    <p class="hint">A circuit is identified by <b>#ID.processor</b>, e.g. <span class="mono">4339.0</span> (circuit #4339 on processor 0). Lens resolves it exactly like the TapeKit spec: <span class="mono">factory.cpuAt()</span> → <span class="mono">ownerOf()</span> → <span class="mono">opener.accountOf()</span> → <span class="mono">isOpened()</span>.</p>
+    <div class="row" style="margin-top:0">
+      <input id="inCircuit" type="text" placeholder="e.g. 4339.0  or  1.424" style="max-width:260px">
+      <button class="btn ghost" id="btnLookup">Resolve</button>
+      <span class="muted small">Try <a href="#" id="tryVxrg">1.424</a> (ViperX leverage circuit) or <a href="#" id="tryGen">1.0</a></span>
+    </div>
+    <div id="lookupOut" style="margin-top:14px"></div>
+  </section>
+
+  <section id="featured">
+    <h2>Featured — ViperX Risk Guardian (processor #424)</h2>
+    <p class="hint">A production app that gates every trade with TapeOut circuits. Four 16-bit comparators, each a NAND netlist verified against all 65,536 inputs before deployment.</p>
+    <dl class="kv">
+      <dt>Processor</dt><dd><span class="mono">0xb57b56034e2dc25161e2512CfC40b24EA3bee1Fb</span> (<a href="https://www.oklink.com/xlayer/address/0xb57b56034e2dc25161e2512CfC40b24EA3bee1Fb" target="_blank" rel="noopener">OKLink</a>)</dd>
+      <dt>Guardian contract</dt><dd><span class="mono">0x54FaE0b57646365c6e4631E06dFe3d314BA0206A</span> — calls <span class="mono">processor.eval</span> on all four circuits before every trade</dd>
+      <dt>Circuit 1 · leverage_le</dt><dd>Passes when leverage ≤ 20.00× · input = leverage × 100, 16-bit · 38 NAND gates · fail bit 1</dd>
+      <dt>Circuit 2 · slippage_le</dt><dd>Passes when slippage ≤ 2.00% · input = basis points, 16-bit · 41 NAND gates · fail bit 2</dd>
+      <dt>Circuit 3 · drawdown_le</dt><dd>Passes when drawdown ≤ 25.00% · input = basis points, 16-bit · 37 NAND gates · fail bit 4</dd>
+      <dt>Circuit 4 · cooldown_ge</dt><dd>Passes when ≥ 10 s since the last trade · input = seconds, 16-bit · 42 NAND gates · fail bit 8</dd>
+      <dt>Proof on mainnet</dt><dd>5× long passed all four circuits and opened; 25× long reverted with <span class="mono">CircuitRiskRejected(1)</span> (leverage circuit). <a href="https://docs.viperx.site/security/tapeout-guardian" target="_blank" rel="noopener">ViperX docs</a></dd>
+    </dl>
+  </section>
+
+  <footer>
+    Built for the X Layer TapeOut Accelerate hackathon. TapeOut factory <span class="mono">0x1f09daefa827f02cbb40967cc91b259763760761</span> · Market <span class="mono">0xd89f358c48a7B632c9845af2a02A32eB90DD75DB</span> · X Layer mainnet (196), RPC <span class="mono">https://rpc.xlayer.tech</span>. All reads are public and read-only. Lens never asks for a wallet, never signs, never moves funds. Processor data is read live from the chain; the registry snapshot bundled with this repo was scanned on 2026-12-05.
+  </footer>
+</div>
+
+<script>
+const RPC_URL = "https://rpc.xlayer.tech";
+const FACTORY = "0x1f09daefa827f02cbb40967cc91b259763760761";
+const OPENER = "0x021745DE2f42A7839d96f2d3634d0294487D81F1"; // TapeOut container opener (same code family; used for accountOf/isOpened)
+const VXRG = "0xb57b56034e2dc25161e2512CfC40b24EA3bee1Fb";
+const FACTORY_ABI = [
+  "function cpuCount() view returns (uint256)",
+  "function cpuAt(uint256 i) view returns (address)",
+  "function isCPU(address) view returns (bool)"
+];
+const PROC_ABI = [
+  "function name() view returns (string)",
+  "function symbol() view returns (string)",
+  "function ownerOf(uint256 tokenId) view returns (address)",
+  "function totalSupply() view returns (uint256)"
+];
+const OPENER_ABI = [
+  "function accountOf(address circuits, uint256 tokenId) view returns (address)",
+  "function isOpened(address circuits, uint256 tokenId) view returns (bool)"
+];
+const EVAL_ABI = ["function eval(uint256,bytes) view returns (bytes)"];
+
+let provider, factory, opener, vxrg;
+let cpuCount = 0, page = 0;
+const PAGE_SIZE = 20;
+const $ = id => document.getElementById(id);
+const short = a => a ? a.slice(0,6) + "…" + a.slice(-4) : "—";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function le16(v){ const n = Math.round(v); return ethers.getBytes("0x" + (n & 0xff).toString(16).padStart(2,"0") + ((n >> 8) & 0xff).toString(16).padStart(2,"0")); }
+
+async function init(){
+  provider = new ethers.JsonRpcProvider(RPC_URL, 196, { batchMaxCount: 1 });
+  factory = new ethers.Contract(FACTORY, FACTORY_ABI, provider);
+  opener = new ethers.Contract(OPENER, OPENER_ABI, provider);
+  vxrg = new ethers.Contract(VXRG, EVAL_ABI, provider);
+  try {
+    const [n, b] = await Promise.all([factory.cpuCount(), provider.getBlockNumber()]);
+    cpuCount = Number(n);
+    $("statCount").textContent = cpuCount;
+    $("liveBlock").textContent = "block " + b;
+    loadPage(0);
+  } catch(e){ $("procRows").innerHTML = '<tr><td colspan="5" class="err">Could not reach X Layer RPC: ' + esc(e.message.slice(0,160)) + '</td></tr>'; }
+}
+
+async function loadPage(p){
+  page = Math.max(0, p);
+  const totalPages = Math.max(1, Math.ceil(cpuCount / PAGE_SIZE));
+  if (page >= totalPages) page = totalPages - 1;
+  $("pg").textContent = (page + 1) + " / " + totalPages;
+  const end = cpuCount - page * PAGE_SIZE; // exclusive upper bound (newest first)
+  const start = Math.max(0, end - PAGE_SIZE);
+  $("procRows").innerHTML = '<tr><td colspan="5" class="muted">Loading processors ' + start + '–' + (end-1) + '…</td></tr>';
+  $("pageInfo").textContent = "CPUs " + start + "–" + (end - 1) + " of " + cpuCount;
+  const rows = [];
+  for (let i = end - 1; i >= start; i--) {
+    try {
+      const addr = await factory.cpuAt(i);
+      const proc = new ethers.Contract(addr, PROC_ABI, provider);
+      const [name, symbol] = await Promise.all([proc.name(), proc.symbol()]);
+      rows.push({ i, addr, name, symbol });
+    } catch(e){ rows.push({ i, addr:"—", name:"(unreadable)", symbol:"" }); }
+  }
+  $("procRows").innerHTML = rows.map(r =>
+    '<tr><td class="num">' + r.i + '</td><td>' + esc(r.name) + '</td><td>' + esc(r.symbol) + '</td>' +
+    '<td class="mono">' + esc(r.addr) + '</td>' +
+    '<td><a href="#" data-cpu="' + r.i + '">Details</a></td></tr>').join("");
+  document.querySelectorAll("[data-cpu]").forEach(a => a.addEventListener("click", ev => { ev.preventDefault(); showDetail(Number(a.dataset.cpu)); }));
+}
+
+async function showDetail(i){
+  const box = $("procDetail");
+  box.innerHTML = '<p class="muted">Loading CPU #' + i + '…</p>';
+  try {
+    const addr = await factory.cpuAt(i);
+    const proc = new ethers.Contract(addr, PROC_ABI, provider);
+    const [name, symbol, isCpu] = await Promise.all([proc.name(), proc.symbol(), factory.isCPU(addr)]);
+    let holder = "—", opened = "—", container = "—", supply = "—";
+    try { holder = await proc.ownerOf(1); } catch(e){ holder = "(no circuit #1)"; }
+    try { supply = (await proc.totalSupply()).toString(); } catch(e){}
+    try {
+      container = await opener.accountOf(addr, 1);
+      opened = await opener.isOpened(addr, 1) ? "opened" : "not opened";
+    } catch(e){ container = "(opener n/a on this chain)"; }
+    box.innerHTML = '<h3 style="margin-bottom:8px">CPU #' + i + ' — ' + esc(name) + ' (' + esc(symbol) + ')</h3>' +
+      '<dl class="kv">' +
+      '<dt>Processor contract</dt><dd class="mono">' + esc(addr) + ' · <a href="https://www.oklink.com/xlayer/address/' + addr + '" target="_blank" rel="noopener">OKLink</a></dd>' +
+      '<dt>Factory check</dt><dd>' + (isCpu ? '<span class="pill ok">isCPU ✓</span>' : '<span class="pill no">not a factory CPU</span>') + '</dd>' +
+      '<dt>Circuit #1 holder</dt><dd class="mono">' + esc(holder) + '</dd>' +
+      '<dt>Circuit #1 container</dt><dd class="mono">' + esc(container) + '</dd>' +
+      '<dt>Container status</dt><dd>' + esc(opened) + '</dd>' +
+      '<dt>Total supply</dt><dd>' + esc(supply) + '</dd>' +
+      '<dt>On-chain name</dt><dd class="mono">1.' + i + '.tape</dd>' +
+      '</dl>';
+  } catch(e){ box.innerHTML = '<p class="err">Failed to load CPU #' + i + ': ' + esc(e.message.slice(0,160)) + '</p>'; }
+}
+
+async function evalAll(){
+  const lev = parseFloat($("inLev").value), slip = parseFloat($("inSlip").value),
+        dd = parseFloat($("inDd").value), cd = parseFloat($("inCd").value);
+  if ([lev, slip, dd, cd].some(v => isNaN(v) || v < 0)) { $("simOut").innerHTML = '<p class="err">Enter non-negative numbers for all four inputs.</p>'; return; }
+  $("evalStatus").textContent = "Calling processor.eval on X Layer…";
+  $("simOut").innerHTML = "";
+  const cases = [
+    { id:1, label:"Leverage", input: Math.round(lev*100), disp: lev.toFixed(2)+"×", rule:"≤ 20.00×", gates:38 },
+    { id:2, label:"Slippage", input: Math.round(slip*100), disp: slip.toFixed(2)+"%", rule:"≤ 2.00%", gates:41 },
+    { id:3, label:"Drawdown", input: Math.round(dd*100), disp: dd.toFixed(2)+"%", rule:"≤ 25.00%", gates:37 },
+    { id:4, label:"Cooldown", input: Math.round(cd), disp: cd+"s", rule:"≥ 10 s", gates:42 },
+  ];
+  const results = [];
+  for (const c of cases) {
+    try {
+      const data = await vxrg.eval(c.id, le16(c.input));
+      const b = ethers.getBytes(data)[0];
+      results.push({ ...c, pass: b === 1 });
+    } catch(e){ results.push({ ...c, pass:null, err:e.message.slice(0,100) }); }
+  }
+  $("evalStatus").textContent = "Evaluated live on X Layer mainnet · processor #424 · " + new Date().toLocaleTimeString();
+  const allPass = results.every(r => r.pass === true);
+  $("simOut").innerHTML =
+    '<div class="results">' + results.map(r =>
+      '<div class="rc"><div class="t">Circuit ' + r.id + ' · ' + r.label + ' (' + r.gates + ' NAND gates)</div>' +
+      '<div class="s ' + (r.pass === true ? "pass" : r.pass === false ? "fail" : "") + '">' + (r.pass === true ? "PASS ✓" : r.pass === false ? "FAIL ✗" : "ERROR") + '</div>' +
+      '<div class="d">Input ' + esc(r.disp) + ' · rule ' + r.rule + (r.err ? ' · ' + esc(r.err) : '') + '</div></div>').join("") + '</div>' +
+    '<div class="verdict ' + (allPass ? "pass" : "fail") + '">' + (allPass ? "ALL CIRCUITS PASS — this trade would be allowed." : "BLOCKED — at least one on-chain risk circuit failed.") +
+    '<div class="sub2">' + (allPass ? "The four NAND netlists on processor #424 all returned 1 for these inputs." : "Failed: " + results.filter(r => r.pass === false).map(r => "circuit " + r.id + " (" + r.label + ")").join(", ") + ". In ViperX this reverts with CircuitRiskRejected(diagnosticBits) and no funds move.") + '</div></div>';
+}
+
+async function lookup(){
+  const raw = $("inCircuit").value.trim();
+  const m = raw.match(/^(\d+)\.(\d+)$/);
+  const box = $("lookupOut");
+  if (!m) { box.innerHTML = '<p class="err">Use the form #ID.processor, e.g. 4339.0 or 1.424.</p>'; return; }
+  const id = Number(m[1]), cpu = Number(m[2]);
+  box.innerHTML = '<p class="muted">Resolving ' + id + '.' + cpu + '.tape…</p>';
+  try {
+    if (cpu >= cpuCount) { box.innerHTML = '<p class="err">No such CPU: processor #' + cpu + ' does not exist (factory has ' + cpuCount + ').</p>'; return; }
+    const addr = await factory.cpuAt(cpu);
+    const proc = new ethers.Contract(addr, PROC_ABI, provider);
+    const [name, symbol] = await Promise.all([proc.name(), proc.symbol()]);
+    let holder = "—", opened = "—", container = "—";
+    try { holder = await proc.ownerOf(id); } catch(e){ holder = "(no such circuit)"; }
+    try { container = await opener.accountOf(addr, id); opened = await opener.isOpened(addr, id) ? "opened" : "not opened"; }
+    catch(e){ container = "(opener n/a on this chain)"; }
+    box.innerHTML = '<dl class="kv">' +
+      '<dt>On-chain name</dt><dd class="mono">' + id + '.' + cpu + '.tape</dd>' +
+      '<dt>Processor</dt><dd>#' + cpu + ' — ' + esc(name) + ' (' + esc(symbol) + ') · <span class="mono">' + esc(addr) + '</span></dd>' +
+      '<dt>Circuit holder</dt><dd class="mono">' + esc(holder) + '</dd>' +
+      '<dt>Container</dt><dd class="mono">' + esc(container) + '</dd>' +
+      '<dt>Container status</dt><dd>' + esc(opened) + '</dd>' +
+      '<dt>Site</dt><dd><a href="https://' + id + '-' + cpu + '.tapekit.org/" target="_blank" rel="noopener">' + id + '-' + cpu + '.tapekit.org</a> (if the container hosts a site)</dd>' +
+      '</dl>';
+  } catch(e){ box.innerHTML = '<p class="err">Lookup failed: ' + esc(e.message.slice(0,160)) + '</p>'; }
+}
+
+$("btnEval").addEventListener("click", evalAll);
+$("btnSafe").addEventListener("click", () => { $("inLev").value=5; $("inSlip").value=1.5; $("inDd").value=20; $("inCd").value=15; evalAll(); });
+$("btnRisky").addEventListener("click", () => { $("inLev").value=25; $("inSlip").value=2.5; $("inDd").value=30; $("inCd").value=5; evalAll(); });
+$("btnPrev").addEventListener("click", () => loadPage(page - 1));
+$("btnNext").addEventListener("click", () => loadPage(page + 1));
+$("btnJump").addEventListener("click", () => { const v = parseInt($("jumpCpu").value, 10); if (!isNaN(v) && v >= 0 && v < cpuCount) { const p = Math.floor((cpuCount - 1 - v) / PAGE_SIZE); loadPage(p).then(() => showDetail(v)); } });
+$("btnLookup").addEventListener("click", lookup);
+$("tryVxrg").addEventListener("click", e => { e.preventDefault(); $("inCircuit").value = "1.424"; lookup(); });
+$("tryGen").addEventListener("click", e => { e.preventDefault(); $("inCircuit").value = "1.0"; lookup(); });
+$("inCircuit").addEventListener("keydown", e => { if (e.key === "Enter") lookup(); });
+
+init();
+</script>
+</body>
+</html>
